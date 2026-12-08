@@ -7,9 +7,9 @@ name: Fanta · notizie e probabili
 # Per un giro immediato: Actions → "Fanta · notizie e probabili" → Run workflow.
 
 on:
-  # In pausa: per riattivare togli il cancelletto dalle due righe sotto.
-  # schedule:
-  #   - cron: '7,37 5-21 * * *'
+  # Riattivato il 9/12/2026: i dati li legge il bot Telegram (stanza Fantacalcio del gruppo Lab).
+  schedule:
+    - cron: '7,37 5-21 * * *'
   workflow_dispatch:
     inputs:
       debug:
