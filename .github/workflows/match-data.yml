@@ -7,8 +7,9 @@ name: Dati partite
 # Per un giro immediato: Actions → "Dati partite" → Run workflow.
 
 on:
-  schedule:
-    - cron: '20 6-22 * * *'
+  # In pausa: per riattivare togli il cancelletto dalle due righe sotto.
+  # schedule:
+  #   - cron: '20 6-22 * * *'
   workflow_dispatch:
 
 permissions:
