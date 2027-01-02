@@ -1,0 +1,6315 @@
+{
+ "version": 1,
+ "updated": "2027-01-02T18:12:29Z",
+ "rosa": [
+  {
+   "ruolo": "P",
+   "nome": "Daffara",
+   "squadra": "Parma",
+   "costo": 1.0,
+   "qt": 5.0,
+   "fvm": 1.0,
+   "mv": 0.0,
+   "fm": 0.0,
+   "pv": 0.0
+  },
+  {
+   "ruolo": "P",
+   "nome": "Corvi",
+   "squadra": "Parma",
+   "costo": 2.0,
+   "qt": 5.0,
+   "fvm": 5.0,
+   "mv": 6.0,
+   "fm": 4.33,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "P",
+   "nome": "Maignan",
+   "squadra": "Milan",
+   "costo": 30.0,
+   "qt": 15.0,
+   "fvm": 26.0,
+   "mv": 6.17,
+   "fm": 5.33,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Ramon",
+   "squadra": "Como",
+   "costo": 2.0,
+   "qt": 13.0,
+   "fvm": 18.0,
+   "mv": 6.25,
+   "fm": 6.75,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "costo": 2.0,
+   "qt": 8.0,
+   "fvm": 9.0,
+   "mv": 6.0,
+   "fm": 5.8,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "costo": 20.0,
+   "qt": 13.0,
+   "fvm": 16.0,
+   "mv": 6.33,
+   "fm": 6.25,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Scalvini",
+   "squadra": "Atalanta",
+   "costo": 1.0,
+   "qt": 9.0,
+   "fvm": 11.0,
+   "mv": 5.83,
+   "fm": 5.83,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "costo": 1.0,
+   "qt": 7.0,
+   "fvm": 9.0,
+   "mv": 5.67,
+   "fm": 5.67,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Zortea",
+   "squadra": "Bologna",
+   "costo": 1.0,
+   "qt": 7.0,
+   "fvm": 9.0,
+   "mv": 6.0,
+   "fm": 6.0,
+   "pv": 4.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "costo": 12.0,
+   "qt": 13.0,
+   "fvm": 17.0,
+   "mv": 5.8,
+   "fm": 5.8,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "D",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "costo": 22.0,
+   "qt": 12.0,
+   "fvm": 19.0,
+   "mv": 6.0,
+   "fm": 5.9,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "costo": 1.0,
+   "qt": 9.0,
+   "fvm": 13.0,
+   "mv": 6.08,
+   "fm": 6.25,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "costo": 15.0,
+   "qt": 14.0,
+   "fvm": 28.0,
+   "mv": 5.4,
+   "fm": 5.4,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Colpani",
+   "squadra": "Monza",
+   "costo": 1.0,
+   "qt": 8.0,
+   "fvm": 7.0,
+   "mv": 5.75,
+   "fm": 6.5,
+   "pv": 4.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "costo": 1.0,
+   "qt": 8.0,
+   "fvm": 7.0,
+   "mv": 6.25,
+   "fm": 7.25,
+   "pv": 4.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "costo": 18.0,
+   "qt": 12.0,
+   "fvm": 14.0,
+   "mv": 6.0,
+   "fm": 6.0,
+   "pv": 4.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "costo": 20.0,
+   "qt": 12.0,
+   "fvm": 21.0,
+   "mv": 6.08,
+   "fm": 6.25,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Pulisic",
+   "squadra": "Milan",
+   "costo": 40.0,
+   "qt": 25.0,
+   "fvm": 76.0,
+   "mv": 6.5,
+   "fm": 7.67,
+   "pv": 3.0
+  },
+  {
+   "ruolo": "C",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "costo": 26.0,
+   "qt": 11.0,
+   "fvm": 18.0,
+   "mv": 5.9,
+   "fm": 6.6,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "Diao",
+   "squadra": "Como",
+   "costo": 23.0,
+   "qt": 14.0,
+   "fvm": 32.0,
+   "mv": 6.33,
+   "fm": 7.33,
+   "pv": 6.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "costo": 6.0,
+   "qt": 5.0,
+   "fvm": 7.0,
+   "mv": 5.83,
+   "fm": 5.83,
+   "pv": 3.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "Woltemade",
+   "squadra": "Juventus",
+   "costo": 153.0,
+   "qt": 21.0,
+   "fvm": 25.0,
+   "mv": 5.67,
+   "fm": 5.67,
+   "pv": 3.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "costo": 2.0,
+   "qt": 12.0,
+   "fvm": 12.0,
+   "mv": 6.5,
+   "fm": 8.0,
+   "pv": 4.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "costo": 1.0,
+   "qt": 6.0,
+   "fvm": 6.0,
+   "mv": 5.6,
+   "fm": 5.5,
+   "pv": 5.0
+  },
+  {
+   "ruolo": "A",
+   "nome": "De Ketelaere",
+   "squadra": "Atalanta",
+   "costo": 46.0,
+   "qt": 15.0,
+   "fvm": 32.0,
+   "mv": 5.75,
+   "fm": 5.75,
+   "pv": 6.0
+  }
+ ],
+ "sources": {
+  "news": {
+   "ok": true,
+   "when": "2027-01-02T18:12:29Z",
+   "feeds": 28,
+   "errors": 0,
+   "items": 31,
+   "error": ""
+  },
+  "probabili": {
+   "ok": true,
+   "when": "2027-01-02T18:12:29Z",
+   "found": 25,
+   "error": ""
+  }
+ },
+ "news": [
+  {
+   "id": "milan, palma o ganiou le idee per sostituire gila. ma chi dei due e il piu adatto?",
+   "title": "Milan, Palma o Ganiou le idee per sostituire Gila. Ma chi dei due è il più adatto?",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcXdLVU9RQ1JQX0p5bGc3dVVRWmRxWmlPaGVNTzJscXBwY1NhSkM5TW9OVXEyMjQzS20teE10dk9iUVR2UHJ4bmFCcDBtcUZTZTlHbGtpNXdsWW45cXFuVFlXaEk5WUpLUlhGTW9BZVVfSE9IVGxEa3pTSk5ETmRVaHVic01DaXNTVG1NcVZYZHNYVlBubWxWdmFpZ0ZVV3NpRF91NnJid2EtWF9NaFFtV1pJLXFQLU5MWmJWR01sYy10RGJIaVVNOVJsVUhLbVJMczhUX2dyajVNOGVzOHdCM9IB5gFBVV95cUxONHA3b09DMk1KaFBYLUcwWURwR09rUUxRY283WnB6MncyNllTX000OTNVYjNnYmtRNnB1WWFkS2NFd0F6VWx1S21QZFRNQzZ0V0hmeWJzX1lWaXBUQ0pIQzhRQVZfTnAycmVIVnppUk1udmFCSE40cVljTERxekotYndDUDg1V0s0UnAwX0hHYnAzRTBJWWNNYTZYWUNnQVd2bmE1ODRSUTdmY2hfcVhSMVh3VzFaRnNFY1JzNjZQUWlaLXNJMENBT3Nia3VabGtlWXRfWXg5VE9ERjBUUlBRS1hvallNUQ?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2027-01-02T17:41:45Z",
+   "players": [
+    "Gila"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "udinese-atalanta, le probabili formazioni della partita di serie a",
+   "title": "Udinese-Atalanta, le probabili formazioni della partita di serie A",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlNadEJrZTlsRzZnSFhyTjJFdkVJc3pKdjh3QUV1eXhlbXlEekNOWGpTLUNLcFNlTnFsTjJQVlRWN1JYU3oyTjB5UEx2V2JyZ1ZWdThMQkU1cHZJOGZjVHBWczc3a2FoMl9sYUJaRUNRVGF3aVNkakVRdzZUZFpIWFZzTURiQXM3azBPOXIyMGNYX0Q5Y3IwNlViR1o?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T17:34:06Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "como-lecce, le probabili formazioni della partita di serie a",
+   "title": "Como-Lecce, le probabili formazioni della partita di Serie A",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOF82U3hucDJ0SjBDdk1rVzAzTC1vZ2VpVlpwZFJGZGVnWEI2V2VwdVhKWno5OGRCdV91dEZWdnFFQkJTeXBJS1l4aHlIUHR5MnRYUGJLQTRWazZtbmJtSk85RWdZT3BsRU81WHpCMmxMM2ZBSUNKNWRQMkZwa2JPaDVzbkJUcjA0WUpmYlBXY01YZkZP?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T17:21:34Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "casadei sblocca, abate espulso, che adams match winner: torino-venezia per immagini",
+   "title": "Casadei sblocca, Abate espulso, Che Adams match winner: Torino-Venezia per immagini",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOUUyQ0V5aUhnV2xyWHR3LS05enUyamZiNnV1U2dLM2hoTnN1Yll1SkRNQW5iZGxFOU5SWmh2VGcyTXlUdk1TN2RIWDdLWW1ZckhtRlZhQk53T0RSbzZBSWU1anBkbWIzekM1UnFmNmhXVC0xYzFXOUo4MkdVQVdsY3VkQ2N3UFJPeGhDc2tha2JVWENxMUJBMnhGTkhyVk5Rck1VMU9QUHNTLXRhaVpkZVRiT3RadEhuU202NmVFVV9EcVdwU2hCZEFQOU16QzZrOGFOWGp0V0xuZ3dEZFdkUzZB0gHkAUFVX3lxTE14NUtpdENtdHd4emJUSWY0b3BzdXdOU1pLVDFmMGJZU1R1czczSVBPRkxyVkVBZEc0Q3VPajU2Q20wR2lOOUZpZkdSbV9rWVo5OXVsamtSa3lJdWVGTExOSWhzdG1IZUx3d1llcWNBczl4ZE5CT1QtbW13U1ROOEl4Slh3c1NGcVVJMlMwZXgyWFoyS0hmeU9OTERQaGxqSkEzcFF3ZmNsYU90RGNTWFFLajhmMmlJaUxiNW8xamw2d0VIbE5xSzJlcWh6WnlxNy03WTNycl83Z09uWFRtZVlRNEZwVA?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2027-01-02T16:32:00Z",
+   "players": [
+    "Adams C."
+   ],
+   "category": "squalifica",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "adams fa felice il torino: venezia ko 2-1. abate espulso, niente derby con la juve",
+   "title": "Adams fa felice il Torino: Venezia ko 2-1. Abate espulso, niente derby con la Juve",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWEzMmNSd2Z6dmxkSlJhUzlZUS1QaGxGcks1VW9odVhsTDUycG9vcGxCMV9FLXNsZE5wdlZkUWRWeDZickxNY3p0RlVWaWRab2RZM0laMl94RHpla2dkQWNuejliRUpiTDNvWTdET1RUTzkxa3U4Zlc2Q1dpSE9ydmw1R290RjhSRzJ6QVoySjFNejBISVdodEFyYU03OUZrQ09tQVZfNlZ5SmJPSTRuU28yRUxpb1NYUWN2cFo2MnZtZ0x4eU9hZUJ2dE14NzBQdWlkWUVoNUVHUHRSVWdJME1fSThNNGpGdVNCZnhTWG1hQk3SAfYBQVVfeXFMTmtwREdDVWVyRndwZlU1c0N1MElTaVNqX0UzWVE3cm5nQWRoYzlmdXl2SkU4TVZ0bTczUW0wLWMtMzB4YjRSdlZYMlpvX2lJM0tESlZnbmxHZlhOdWJ5R3B3cmNEUVVVR1VRTFlpWmFBQ3dObDNOR2puYmZ4NWowTHpQWlB6TXJfalFhT1VCZ0h3ZU5CN3hJamM5UTlOdjlrSDBwY0NkZXkwUUk0alNOazRteXJhUXBCdlR1RHhtVHk5emNhTGFqbmZhWWZjYi14VXloUDJISGVXSVJNOFVDeGQxeThPUmwwenlvaXhuWUx0c3h0MlFB?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2027-01-02T16:08:15Z",
+   "players": [
+    "Adams C."
+   ],
+   "category": "infortunio",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "crollo lazio e manita fiorentina, pellegrino show tra le polemiche. torino-venezia, decide adams",
+   "title": "Crollo Lazio e manita Fiorentina, Pellegrino show tra le polemiche. Torino-Venezia, decide Adams",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM3RrT0NIci1LakxocVBPTllJTXc5bFZuVWtMTl80X0NZSGRNeWd5cHlhRGlFLTVVbjZCQXhXcExKN0dCLU43eTdXaGN3Q0g0NHlNc3NVeUdIZ0xYWWphSTFyT3lIcEI3elhPRTZ6QVZpa3A5dXpoemluVlpFSnVTNGk2RmExS01POHYxSk5zeXpzVjdXRk5McDRkM1NwYTlBSHdwYldXTXNhY0hjb19RSU0wcGpQcXZQUmlaV0lmcWdPZldBeUpJQ2pYVFgxdi10N04tVHVicDczaC1hX0lINVM3T3lxQ3pjZ09EXzkwVUlmdnc?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2027-01-02T16:03:00Z",
+   "players": [
+    "Adams C."
+   ],
+   "category": "news",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "\"che\" vince il duello degli adams: il torino batte il venezia allo scadere",
+   "title": "\"Che\" vince il duello degli Adams: il Torino batte il Venezia allo scadere",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnAtRGUwM1h3MU5rSjhOdG1teEplX2lTUWhxakczRjZWVkVrUkdjQjRoaXoyX0JlYUFGeTU3MFFkZ2k0NjlSeUNEd25hVWFJUldFQjBLSUV0VUIxX3JOcVdoSThrRmV1VHZFTkxHZHk5VkZSLXZvQnM2MnFXYTNEN05qeTVMRXJ6SkNRR3R5UGg5S1daalluRDhLMHo5a2xBa0pDLU5iR2ZSVHFROUtSWXdENnFmUEJFellvRHZIZGhJQnQyYThmcjA3MmxQWGNSSGZPUlJ6VjbSAd4BQVVfeXFMTjZNRzRiYzZ5MXhLS2dFdWJtUUwwOHMteUpReDJ4U3FrYWk5LUpIX2dkekR4Z1FIQldtek5yMUFvb294SzBVYUlfVm1GeDNSS08yQ3gyV3QzTmt2X2hOOUVibWpUOGRxRlB5c2Jaamx0ckdhNXdZdndVNUIwWU9mSnVkSlMtdVFuVWdhOGZhNEo3b3FRb3hUdlFfWkE5UGRrQklDM3FCWUZaMmRpbllaUGY3R3p3bG50UVJCYUQ1SmlCQWZRanBuLVNrVUZKUDlvVDFHNUVwN1VNTW1jQ0RR?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2027-01-02T16:00:00Z",
+   "players": [
+    "Adams C."
+   ],
+   "category": "news",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "roma-frosinone, le probabili formazioni della partita di serie a",
+   "title": "Roma-Frosinone, le probabili formazioni della partita di Serie A",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWYtTkJ3c2lEZmhEZlNKWkhfeEx3d2E0ejV1MXhCSk9XS044N0tiUVB2aU43aUlqN3BrMXVvbU5iNzJrX05CakJBbDExVGM2U2NRWm16Q1RocDNzVU1vc1VyZE5SVS1ETi1JdXJieHBFOTlMRlhOcmZjZ1Nlc2h3Xy1BbmwzU2VZU0ZuQlJpWGZlcFF4ZmFNdkFR?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T15:15:02Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "inter-sassuolo, le probabili formazioni della partita di serie a",
+   "title": "Inter-Sassuolo, le probabili formazioni della partita di Serie A",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOFl3WjV5dnk3dXVXNVh0RWNMVUhCNnM1eWpOby15S0UxNTBUTmFVMUFhQjFjdDRFUTk5ZllGRG84azA2bFZaWkFsQklYWjVjWGhCZ2c0YXZMOWRueDh1TkROWVVrcmdrZFJHbmxqTHJ2dXlIbEw2R1ltSEZWcjhSRXFnbTRsVmVTOC1IY1dFSnlzOTRNaDZEVm5B?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T14:40:35Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "inter, josep martinez e stones out col sassuolo: i motivi! e chivu: “il mercato di gennaio, spence, jones e calha...”",
+   "title": "Inter, Josep Martinez e Stones out col Sassuolo: i motivi! E Chivu: “Il mercato di gennaio, Spence, Jones e Calha…”",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY25LVlFHaUpaT0ZCUEtpT2VXV3hqT0V2S0djMmkzRFRVYzJ6dmF1TXBIdGxjTVV4YVhtWlhRRjZTZmh1amZrdTlRUHhwZW13U25qM1FYT2UtWWJmaUpTQlFZOXQ4QVRKN2R2WU5DOG9WX1loY1VfUE1UV2ZQWHVYM0hxczDSAYoBQVVfeXFMTWYzOS1LdUZiMjZQeVNHS09OTVVkcGFQRThqbW14QTJMTWYxY29xOVFtSnE3dHpOZl83Yk9CQXR3dXdmQVpsSmJ4WXoxQml2SnpscnlmaE84Ry1sU0xvY1VpWm9sNUNFYllpT2pfUjNTdC1aYW5rMjVKb3F0QTNXTnpCenZfRzJOWG5B?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T13:45:47Z",
+   "players": [
+    "Jones C."
+   ],
+   "category": "infortunio",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "moreira e pulisic non sono infortunati, ma andranno in panchina col monza: la strategia di amorim",
+   "title": "Moreira e Pulisic non sono infortunati, ma andranno in panchina col Monza: la strategia di Amorim",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWThTYW45d3FtcTRtcDg2YU1FMjlzRVpGYXg3TzRYbW1FT3c4ZWd2azBxRWVRakFGSXBhbXVTUHNsN0JrZzBhUXJSVGhxZHgzc0gwRlFsSlVmMnREQzR3Ynh0Nmo0MTdxWGMwVHA0aFktVzBqRVk0UW82VzRCb2NHRVBnY3ZrZ1pIeEtKQVpEYmY5eFpLWTBKR1JpV2tObmZRVjdoS0JfVmt4VE93VjFHX1Vya0cyX2QzMEJXeDQycDktcmZWNllqOWt4MHhpTEZ1U05jUtIB2gFBVV95cUxOeEtncEdsTGlqamNOLUlRMUZNeUowb1dqUmgwU1RDWktHUWZvcDN0dWVPOFc2TU01d1p3cHRESnUyRGxQdUJZN3VEWWNCUnVMVXh1V0ljRFZ5OTJ5SU8xQlRQal9fb0JZQkhvNkQxdEFSYzduY3ZscVhmOHNBT19rZHZLMkZoMXQ0eGtsOXNOY1liaF9ESVlZZ2kzWVM3VkF3ZTdYR2U5aXBxNDBXYjBqVENzamRsOHVBRE5VWFVPSklRWmJva0xzNEQ0N2o5cTdtM2pMWF9TMHhpZw?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2027-01-02T13:30:44Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "infortunio",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "formazioni ufficiali - fuori simeone, vlasic e ndour! le scelte su cacciamani, yeboah, taylor, noslin e mastantuono",
+   "title": "FORMAZIONI UFFICIALI - Fuori Simeone, Vlasic e Ndour! Le scelte su Cacciamani, Yeboah, Taylor, Noslin e Mastantuono",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGMxdDg1NWpBS1NIRThaWGdYdTNSYjlQQTBWYXJCYkJaYWc4SHlRVWdSMVlkRDJLVE1UaFU0Vjd4QXA4MkpQQmFRYVYwU0VEU01ZLWl3Q1NNRzVqV0taMnlndWtGeDgzT2FZQVBDdmhqQklMeWdLUThsQ0p3OUptQ2JxcGNXTXltdHRkanpmTXJFN1NLTUNuWjQ5YUxEcXdwS19nY0ZDejZCUmxqSVFQRzJOZWTSAboBQVVfeXFMUC1VYnpKYmJtQlJWd3YxZDVBNTNSS0hnM1A4blVqeng0REI5WllmMTZ3VWtqblcydkdsM09qNFZNWlkwajl3bFN2cjRaOHg2bnZBbzBhOFRfcDFnNXFUYUxjNW1fNWNwNkNzc0tnN2EyWUcyMV9oQUh0UDN3ZDBuUGRlVVVoVjBDNG1HNnB4YTg5S3QyeGxDX1hsT2FGTkU3YUEyNHZxZGNTZE1WSHZUdjNVVnhITXlLVzlR?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T13:25:26Z",
+   "players": [
+    "Cacciamani"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "le probabili formazioni della 17^ giornata",
+   "title": "Le probabili formazioni della 17^ giornata",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHRCUEpSRko2bUFJZGFVZDBrSzJ6RU1JeUh6cEdMdUluSW4xRmJwQzRZNmF0YndBWVVHTjRWVXR3bnJWNC1vN3JibkhvNklmZHBYZW5leDl0Qjh4UkxqeDl2Qm5EU1F4M0E0VjhoMDRJZGtTd2NucVFMZGhfWm40SVFqaWpFbEVFNVNsQTZxYVpfVWhzU0VlTC1GTENfVlo5?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T13:05:57Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "torino-venezia, le formazioni ufficiali: la scelta su gineitis, busio, vlasic, hainaut e i due adams",
+   "title": "Torino-Venezia, le formazioni ufficiali: la scelta su Gineitis, Busio, Vlasic, Hainaut e i due Adams",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObzZHSVZOUTNCaHptWjFodms3MEM0YXRad041OVNZUHNFY19jSnJqNnhXNm55UXJWZjlWX2x3SnNMcTA3OERJZ2hYMzVnbzVWRUtZQmN2QnU0RWtsLVFxT3ZPaXZIdDNuNnVWN2pZQ29HbFk4UUdoVVlOWThzSndWcUp0NS1tTXlMOW8w0gGQAUFVX3lxTE1fNXhSbC1fV1lWYzU2anY3dlp6emx4ZUs0NkdHWWhLWnBEbVhMX3cwZ1dhalM5NTlVWGRRMllOYkgzUThPRnV4Y3FuaFY4NzNFQnBodnFBWDZPbkVuUzRzRVI3NW1fb0tMeFpCM0txOHRzR2JfRVN1S25yd1VnX3dLcnl6Z0xrX3F1dWpkRVNEVA?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T13:05:45Z",
+   "players": [
+    "Adams C."
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "fiorentina-lazio, le formazioni ufficiali: la scelta su ndour, zaccagni, taylor, goncalves, atta e pinamonti",
+   "title": "Fiorentina-Lazio, le formazioni ufficiali: la scelta su Ndour, Zaccagni, Taylor, Goncalves, Atta e Pinamonti",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQUZaUHNILXhuWWhNMnFCbU8yYXdOZnJoMFQwaks5cHBSVHhtUWhMWDg4NXI5TzJTS0Zxc0VvUXFxMkNTSHhHV3BxUWtjaFEwNTctUVVlcVFqcXdoeUotS2podzlrQnlXaVdrM0JfbE9maE1TUVRR0gF8QVVfeXFMTkR5MkluNVN6U2U0VExCOXkwZXhKUmQyak5FQWJoSUJMZE1OT2huYnFKNDliNWVXSlNUaXcyZ2t2cUFfbThnRnlnVlk5VjV2a0RRa0lnUUpQQmkzc2FOXzlPQnVKY25rNDNON2Z3SlBHLWRhLVFoaEJkWHdxcA?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T13:00:30Z",
+   "players": [
+    "Atta"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "juventus, le scelte di spalletti verso il bologna: koopmeiners in regia. dubbio conceicao-nico",
+   "title": "Juventus, le scelte di Spalletti verso il Bologna: Koopmeiners in regia. Dubbio Conceiçao-Nico",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb09Wd3BYQk5LTTNiUlQ1T1dIZXV1TFptZnhyTVp1a1EwNUs2bENEb0Uzc093d2VLZVZrZFh1OW9FQ1c3d1dJUzZfYjV4aldfQXk3LURMYzI2VEMwYlhsZm5BM3hHUGFvNWxoNm5zYkEya1Z1TjBvT1d4TVI5bUVKdlVXU2JLaGF5QjF2Zk5lU1lWbnBqMVBLTFJWcXVMMW5yX1ROdmRYUWl3Mmtjdlh6OGlSMVhWa2cwdXQwMTl4NEJZTlM5aWtncThucTVZVnJUMk0wY3NyRm9vLVnSAeABQVVfeXFMUDZXZ0hLNjQtNXhIYU1NT3lNSy1OMUZxSThDdkpaMmxWX2hFRm0wcjdoMzhlYjBzRHVPU3FVVVJrRVl3NTFkUWRUZ0VNT3VhTEg3cDU2cFNrRFVJNHF3TDNURGd2M3ZIQXV4al9QUVVoX0ozZ2c2ejBzRXJRXzhSczdEWmd1ZENNVFE4bmpPSXpQOVFMZXhkMHFsczI5cXNUTmFvLVBpYmVtRWFqekdheFgzb0xrajBvRGwyT1ZQT1V2d1QtTkxoaGVxVW00UklGRWZKd2VWVm8zX21EQndIVnA?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2027-01-02T10:14:43Z",
+   "players": [
+    "Koopmeiners"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T12:03:49Z"
+  },
+  {
+   "id": "probabili formazioni serie a della 17^ giornata: ultime news dai campi",
+   "title": "Probabili formazioni Serie A della 17^ giornata: ultime news dai campi",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHRCUEpSRko2bUFJZGFVZDBrSzJ6RU1JeUh6cEdMdUluSW4xRmJwQzRZNmF0YndBWVVHTjRWVXR3bnJWNC1vN3JibkhvNklmZHBYZW5leDl0Qjh4UkxqeDl2Qm5EU1F4M0E0VjhoMDRJZGtTd2NucVFMZGhfWm40SVFqaWpFbEVFNVNsQTZxYVpfVWhzU0VlTC1GTENfVlo5?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T09:50:31Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "i casi delicati per la 17a al fanta e cosa fare: mastantuono, yildiz, mora, orsolini, carlos e occhio a moreira e pulisic",
+   "title": "I casi delicati per la 17a al fanta e cosa fare: Mastantuono, Yildiz, Mora, Orsolini, Carlos e occhio a Moreira e Pulisic",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDh6cEs4cVBPcDZ1THN5T3J6QmNCTUNJUDVjZ1Jrcnc4UlZLNkl0TERZbDJTVHo2bVZNdEdrUDZsMFEycE56QndONEp0TXd0aVlqWnp6TnU2cEdtc3owNWFkbi1sRWxBUU9BdnZST1daM1N4NmZDektPUURCNTl2NGgwamJLOGtLVDlQSkhMOHZqNGJBSWtlZUlLQVo5eWVzRkVpOHl5LU0ycFnSAbABQVVfeXFMTUlzQThxeHZad254a242UTVuNEo3elVMb0g3UzZkeVFmdGM0VXBDRkhSeENZdmdyVTdDdnVYLXJBUUdhU3lqY3czcjdieHJ6aXZfRktBRE1ZWGtPOUhVeWIyRUtQSEw3ZjdSWVFYazEycGxyV2RHYXhubVdxMUNIbDRpUzZ3cEgzUV9PUzROWUFFbkRSQTFNUXNNamliRTNiYzZCX1U3WFFwQVlRZTFJak0?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T09:20:04Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-02T18:12:29Z"
+  },
+  {
+   "id": "cagliari-genoa, le probabili formazioni del match",
+   "title": "Cagliari-Genoa, le probabili formazioni del match",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3d5UlBDRUluRXo1bUJJS1dMbzhOdUtSZC1mTDhuVzQ0Z0dQU0c3cHctQTM0dFB1bGRicFk3dWJoS0syRUU3OGpzTXBHZjl3dXdfZ3dkNi05TFpvbkUwc0plMzAxVGx0LUlpeFpzX1h3UjAyR3JYMmxUYTZsUFYzRGc1S3NCbUJ5bkJwYUNLRXV3elBEUXI5QkxCZ0Y0RDJ5TGlN?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T09:19:47Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-02T12:03:49Z"
+  },
+  {
+   "id": "monza-milan, le ultime sulle probabili formazioni: cosa filtra su pulisic e moreira! da robinson e varela a cisse",
+   "title": "Monza-Milan, le ultime sulle probabili formazioni: cosa filtra su Pulisic e Moreira! Da Robinson e Varela a Cisse",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1RLRVZVSmhKZVJNUktKdmF3UV94TmNRV3FXSkthTGk0aXJsYVdqVTZzUm4tMjNjOG5jMEhlR0N4amowWGlFSTh6Mm5ObHZmaTJOQ1BrLUx5YUdLTVVtdGIyUWVta1VRem53LWdhSG15NEJjS3FSZ0V4bkNFWFlGSzlrdnQ4VHdoZk1OS25JREtpWVRVM2Ixek5sVEFyaDk4MWFYOHd6UdIBrAFBVV95cUxQbjYyVWhpa0s1N1B2Rzg5aURMbmdLVE9mazF5aVFuR1BVZVFlSUdHQkZ0N1pxTkxWWTFSWHVXTzdxbUZhT2lMUVJ3TTAyaXNsVWlwWXhZZGt6T0hRVHR3SlBRY21ZTU96MFU0YXBYX0pzOXRnWkpXWDlUOHpkcWxTQWtwQzd2QUE4T2FqVUdDTEFwbUZuckxmcmxQQmdHa29UMlpUSGFCNHZYMTVM?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-02T09:10:57Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T12:03:49Z"
+  },
+  {
+   "id": "le probabili formazioni di torino-venezia",
+   "title": "Le probabili formazioni di Torino-Venezia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajlkS1RuVkgtWUJXWnpabzJSM2VCS2FmcVB1SXVaODQzQVl6Vk9nREZZNjJUVWM2WlV6ZDFYNnh3TThqcDNENldjSXF0a3I3dFpja0ZoYnhja0Exa0lPZmkzUWhmRkl1Vnl5S05JNjZTY2xPZTB4RXotZW51QzJZdnRQdXRJbTVGUlFCU2lPYUxfSjljRUJZZTNn?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-02T08:49:24Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "de bruyne, rrahmani, politano, varela e seba esposito: il mercato del napoli e incandescente",
+   "title": "De Bruyne, Rrahmani, Politano, Varela e Seba Esposito: il mercato del Napoli è incandescente",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTzVjdDBseWRiUXl4Z28yMm9Pd095bnNqWFlOM0pKdm0zNFhLU2lNVndSbUZDejBvS1VBU0RlbDJkQ0U4cjV0NklKUjBNcG1HbUdDaVFkakVxYnlxUHc2clRWdG9RUS1vU1ZtN2ZhWTVRcXdSTnViajl4TUIwTUtsd2VWTFo4SklHMWZoZUJVXzZHTXduY3dzY0FqR3JNdENFcWFYbVl5MGlqTjJ3b3FiMTJVaHNqcTBVc0FrcHdIQ3N2NmJuc29OM0pjbkxCM25QUjVpbmhrRnRhZDBRdTlHem82bVY2S0U4Zi1zMzRLUEM1WjlkalBrc0FEbWFrZ21la0Nrc2530gGIAkFVX3lxTE9vMnBab0ZQYWNUbGdwdjU5OUE4aHQ5VEZ1NkFwVUNfQ0tOdGpMZ3dxVkFYdjZGUm1tWWVmYmY5ZXFobUhLMGkwd2puQ25xM0FreXNBdEJuNFBPaDhvcWVzNjV1ZDhOOWJoZkFUc3BnOWp6d0xELXFIVTRfQ2pEandNdlJDRV9rbjNKazRobHB4M0Z1LWZIZ1p2Q1RZWDNwTnV4VWxPTllsdlF6YjFKREpvVUYxekl4QUxxcTBsLWZZSjNBdGhWajB3djZRN1JicGNNOHowU2h4R2JxNjVPV3pqUFpjOThDeHlJOGJyQ0VBUVM5dVp3STB1RlFkTGZyNjEyaTJ3MzZCeQ?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2027-01-02T07:03:00Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "mercato",
+   "first_seen": "2027-01-02T12:03:49Z"
+  },
+  {
+   "id": "le probabili formazioni di fiorentina-lazio",
+   "title": "Le probabili formazioni di Fiorentina-Lazio",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVU9MTmdSbDdZV0JyZFliS0ZzWVVvR0ZQNmYxQ1drcEt0OFYtRWthQ1dUTEpWQ0ZfSkY4bUdCdTJ2ak5KZ0staTRGbzg5V0NKQ1RvWFAxdlFXajdvWUxWdmpyemxfZzhndEVMTnE0RTd0TnZZcW1QeUswbDNOaFZqRWI1Tk5POUZGNlI2cUpaQ0RMcmdDNk1JeGZPdUg?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-01T23:37:35Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "le probabili formazioni di monza-milan: novita su pulisic e moreira",
+   "title": "Le probabili formazioni di Monza-Milan: novità su Pulisic e Moreira",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbFZrLUhNOE4yLXhBOGpKaV96dzZzbEhNOEtvS1NJTmFOQnRBa2FFcXdQNkRKeWhLNDFlMEhhbE5ZSWtpdUZib18wUC1kUHpYakNXOG5FTmx2cjMtZ19LVlFxNEVVRkcza282TUo0bzZxbVluOF9uTFZTQ1ZmMzJISjhEWk9nMVM5bURlQ1NOeE9YYWkwWHc?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-01T22:39:12Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "moreira e pulisic non al meglio: rischio panchina a monza. pronto jashari",
+   "title": "Moreira e Pulisic non al meglio: rischio panchina a Monza. Pronto Jashari",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVY2MWdnWU1KSjc4YXE0WmdYN0V0cFFjT2tlOXV0NU9rbVhObDZZaWc2NWFnMXNIWXRId0xTTHZBbWhleXBaVWRKU1h3YlllNXZSUlZVZWNuVnhwYmJhQnNIVThTYWxhb1dOcFBsS1FzV00xR19EcTBSYllFS2pJTEdaWlpocFRhVWdYTzdfd2hGc2xHcHJiUEl1aFpMUTZqQlB5QzYxR0hGdGgtQWNWR1RGWmZNQXBWSGh1ZWZldjJ5dl9hZU1rc3JB0gHPAUFVX3lxTE1DU3RfSWNxWlRsUmFGMHJOWndUa0pfTmxfM2ZYeWM4SlN2OHBsTFk3LXp0bmxVVWVuRG8yY1FwRnBCcDY1LVM2WW5VeXRsLXAwOXhWMnYteTNpQjRFdnhWejBRTWpvanJjNXB3Yzl6MFRNNGp0TXhDWkRNdGxEeGtsQjRub2RYNDVxWTRjb0VtRGxqYWhBUllvOW1SV3g4N3hPZktfU04wVEpxcElGX1hUZGwxdFk5cG5JVEVzb0NUd1dGaHRUM1BubnNZcGRGOA?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2027-01-01T22:34:37Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "fiorentina-lazio, le probabili formazioni: cosa filtra su mastantuono! da atta e njie a taylor e noslin",
+   "title": "Fiorentina-Lazio, le probabili formazioni: cosa filtra su Mastantuono! Da Atta e Njie a Taylor e Noslin",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa05OWUNqNEwtNGdlcFdscWZuem1sYkJha3N6VFZXZlNaRWllODlpc25ZQ2tWVEpqRkpIUjZ1NnhFazI3emlqZE5PZmxHYVNQLVVONm9ncE1MdFF4cXA3eGNKM040dnpSa2tsaDNHRmlSeWFjYW9OcUtqdUxDNGNGbkVSV09aclBRWmtpSHBjbWlYbVJFRDBlakg0d0l5eXFuRjlNRVZhV2NEWUXSAbABQVVfeXFMUGZacDZ1TkZOc1E5ZWZlcW1EYmpjWUVrZ3phQkRfQzJDWmRXZ0VMQV9NYVN0RWw3QlJzcmVqN09Db0Fxb2d6MWVzb3h0YkRsS1dzN19KcEhZRXRtb195YXQwcG56YTBHM2FpYXY2WW1ZSk5TNVhOUFhxbmFKVGVxMkRZVzQyZGFreVVRdnh5TnRTelQ2ZkU4ZHp2TnRUOHFWNzY4T2UzeTVZNVNmaXNvQjU?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T22:00:45Z",
+   "players": [
+    "Atta"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "ultim'ora - colpani puo cambiare squadra a gennaio: ci sta lavorando forte questo club in serie a",
+   "title": "ULTIM'ORA - Colpani può cambiare squadra a gennaio: ci sta lavorando forte questo club in Serie A",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam5zWDV5YUFEU0tIc0pLZ1JHandsaWMzck90RmcyTEJ0MTZOcWdkYnZoVGpja1lCTWpVZFVKVFdFVVN4OEI1M2l1bDV5Z29Bc1lzbDd5TEhIYUp3Um1rVUpvcFV2cFFRM0ZVeE1BM3BtZEM1QXhvMG1CNUNGQzhzY0tackxfSzE5NElHM1llYUZSYmxFSlRPMtIBngFBVV95cUxOZUhaSC1ZYkxBM0RYUzNoR1ZQZk1FTlNNNVpMZ3N5bE9oaVpXZXU4V3g2Y1RIRF9vdENYdHlocXpyYjdjb3JyYW1vVS1OSWlkdHlENmdQNlNnTHZDNTRrTGFQY0ZZTDRPdmkxeUdOTVdjUFRzSXBvNXdGX052MXMybmZPLW1LNUxmdEFyd0ppdVRtQ2RpUUtPVGVTQ1Bjdw?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T21:45:53Z",
+   "players": [
+    "Colpani"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "torino-venezia, tutto sulle probabili formazioni: da vlasic, cacciamani e simeone a yeboah, busio e haps",
+   "title": "Torino-Venezia, tutto sulle probabili formazioni: da Vlasic, Cacciamani e Simeone a Yeboah, Busio e Haps",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFdWU0xZeGJucjNoWDRUTTQzb1lBNThXM3Fqazkyak5VWGE1T2xzYTl3M3BTeHh4eHlKTERmSTFGX1RUb3F0MkQwVWpMZGZQaUNpS1Z6Z0FWbXFUNUI5TThEczY1Y1ZGZFFpMUxGbG9xVHk5bGxpN29EX0hNS2RNTjN6MlBHaFpDZHEzVTZqMF8wWkw1a1lwaWhNWVBDUEV4RjlFcG1BNFFaR3ZU0gGyAUFVX3lxTFB5T2tLRlAzOHRkNndyOC1qajZqdlVta1VuRVVRb3lYdmVTMG45THJpVkllcVpYTGYwTVV4V3V1SzJ3eXFpbDFqY0Y4YkU5X29RTHB5QUtPcDVDZjJ6SmdtWXZPVUhrU3RPU0xqQ3NBV3JTNHlEY0JYZFZRWmk4RWpLb0xhekdwazVJbHFUYUFTMTlBY2paaThHVUdpandxZXAyMWQwcmdDQ0pWdFlkMk9sclE?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T21:00:34Z",
+   "players": [
+    "Cacciamani"
+   ],
+   "category": "formazione",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "probabili formazioni bologna-juve: yildiz, la scelta di spalletti che sposta l'attacco",
+   "title": "Probabili formazioni Bologna-Juve: Yildiz, la scelta di Spalletti che sposta l'attacco",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN2tIOXFiQXNLV0pJd0lnNVg3Y09UNVo1UkcyYVZUNEQ3Ry1Zd0Qzd2ZxbFVNM0gtb3ZqdmdHcFZtelRoZG12OU52VldDVXJmM19LcTlRY1VTcFdUVkFpcTJWeU14UHJYTklnU091X3dCZ3M3ZldfVERKN2kwazhwLW9NdjZCbnVEOGdBbFJkakpSZjJiYWphbVZCaTFqU1N1SEZBdTJNMFZCX2p1cEpYbWRlQWowTmxvZ1F2d3hsR1VBOG1icnUtNjJyUFljdzR4cVdYMzRuMEw4X2I4cDh5VmtTUmZLQU1OVWk1RUtKd1RqbFXSAfYBQVVfeXFMUEpwNDZLN1hHczh0d0dqU3c5eEFUODQzaUQtTmJTV0hTS2xhTUxQeXZiVFliMUl2dHZmaFVqVUwwc2NNT1otWWs5SkY1YndXdVlqZ1ByWm1pZ2VnWmU3OEtjTkNVcHJjcUhfQWlLdTFCQzBzalg2QkRVX056eFJVT19xTjdhN1h2eHExcmx3Z0k1OENndWZvMXdOSFI2RFdYRVI3YUVHanVGLVRDM24wNFZOUnhLOFhQb24tLVRLaW5Db1ZEZE5VTDhUbWVKV0h5NmJVa0MyNHB3MklzN0UxVFBCM3pYeE5meURpU2drNi1iRWtwZk13?oc=5",
+   "source": "Tuttosport",
+   "sky": true,
+   "ts": "2027-01-01T20:28:30Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "monza, i convocati per il milan: riecco colpani",
+   "title": "Monza, i convocati per il Milan: riecco Colpani",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWRVVXA0bmJ1eE9sNFN5eWVYbzZ6R0pDOGFDWmtzUXMtM1h5Y19XV29vcWg2UFRjXzZIMWtCNzBZTUdCUWtwSUdNZVJiYW52TkFrem9KclY2bGlxTUZhUU1WU213NGEtT09qemk2ZTRKNXV6SzhOZVlxZ2Mwd3J4VGgxVndXRG55c0ZwMmtjUTFlbWE3UUVEY2dPODFTNFg1RDExa1VGcW1aektyX2fSAbMBQVVfeXFMTWs5QUhZSDVOSVVoc0tlVl9IOUpGX3RWeDZ5RnRmQmVfLThTbk0zVVdjRGxzdUZBVmw5NFJuMzY0cFpTRGdtb3kzVEl4ei02dXFnZHFLQlh6cU9FSGtvdkZfNExBbkdhWFhpNy1RTVJ4MUMwbGpyNVhkejkwSTFwdExKTFpDRHlHUndUUFhMN2VoR0hhNHcxcmNXY1BCS0pDU296U2NJMkN1M3lmREltbTlpR3M?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2027-01-01T20:00:00Z",
+   "players": [
+    "Colpani"
+   ],
+   "category": "recupero",
+   "first_seen": "2027-01-02T01:54:46Z"
+  },
+  {
+   "id": "dai campi - forfait monterisi! cisse, mancini, hermoso, dybala, taylor, vojvoda, solet e occhio a mastantuono",
+   "title": "DAI CAMPI - Forfait Monterisi! Cisse, Mancini, Hermoso, Dybala, Taylor, Vojvoda, Solet e occhio a Mastantuono",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdGpfQm9KMDhFd3h3aHZXdlA3d2MtUmwydE9uSG1tUTRCbUp3amxSX19zOHQ5UVpZRlFuT3NyTi14UlU0ZVRldUlROTNiaGJmZXZ0Rm80WkJfTzJvNEdTXzE4SVRpbFM3VGFyRm84Qy1zeEd3a2JwcDI5Q1BiVmJ2LS1BcTkwQXNiNS02eDB1MkNscnFfUnhTcnNRZU15OTFSTmdzOFNFSlZ1WG1tRTEtMXhMNmVmWkhMS2lveHZTNTBsbjR2S0VncEl1OVhVMTdnSV9VNnlpVFlKUdIB3wFBVV95cUxQREQ1dVVSTlpWRHp3T1ZOSzhkRnlMMDBWeFNaQWlQWkxiczJtSWIyem1aZXhSbTJSMVRpMGlRQVZVMmdPVVhGb1JCek9CWFR1M0puZnJGSFFyel82ODkxTHJpdktLemZjRFhUQVZ3WFczZ1hadnc4cEtrbEd3QklPWnBFSVhkZjdfY1U4aF9WLUNubzYzTUptU3pPWDNBOS14T0syX1NIN25vQkVlam4xTDdULWRNWkVydEhXSzRra3k4T1RJazh5VWhGTHFRc1laS1NQOHV2N19sV2NlbG9Z?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T19:15:20Z",
+   "players": [
+    "Vojvoda"
+   ],
+   "category": "infortunio",
+   "first_seen": "2027-01-01T20:58:51Z"
+  },
+  {
+   "id": "zanetti: \"rispondo sul futuro di solet e palma! il modulo, vojvoda, zanoli, miller, zarraga e cosi gestiro gueye\"",
+   "title": "Zanetti: \"Rispondo sul futuro di Solet e Palma! Il modulo, Vojvoda, Zanoli, Miller, Zarraga e così gestirò Gueye\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LVk1JVXJxOENCRXprT0RQNnU4LUxSNVFPLWt3UlRrbmZMZ3NCcUtPM1RpWHJoOHplOVJOVG9zYmNPRnkwcXdVU2JaV3VXTjItbldNT1pkYjFWZGtzRXB0T2hORzViWk5QcWdRZUxXcDFCZlhj0gF6QVVfeXFMTjJXSWJpaHNuQmZXSklhdnFuQ09reDlnZ1dlLVlwMTY1Slc1Wi1qeEhsY1pfTm02V0dxeG95NVB4MENkN0FTSWRNbm5nZW1RQS10Q01qQVcyRzZCUjI4WGc3REVDUG5aeFNiLTB2YVdBQmJfYXoyajRZM1E?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T16:30:23Z",
+   "players": [
+    "Vojvoda"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-01T20:58:51Z"
+  },
+  {
+   "id": "romano - milan, ecco come interpretare le parole di modric sul futuro. occhio a palma: il punto",
+   "title": "Romano - Milan, ecco come interpretare le parole di Modric sul futuro. Occhio a Palma: il punto",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45dFZHTGZaS0I3MEcxRm5uTlR1UUFEYUNrd3AzRlBwNHBkNjREb3R5OXB5X3N2akZmZVpmaFU3NEp5Y0RIa0NKTVFaZnVLcGtkVG1FbnAtMWtpUWdZSllWUGRJYl9ieWFlelBLc3RWa1HSAXZBVV95cUxNLWpkdm41U0s3TXlTRFpRblktYzFTQTh5M2U5Ymc4bHhzM0lyS2xNZE9jWGREZkZ4SzlIaDYyQnlwQkw1czV6bzRRZmNObC1hODZnNDhqS2pVd2NxMVNZQ09STDV0Y1NCbklraW1wdzhISHZ3T2V3?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T13:00:36Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-01T20:58:51Z"
+  },
+  {
+   "id": "le probabili formazioni di roma-frosinone",
+   "title": "Le probabili formazioni di Roma-Frosinone",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWYtTkJ3c2lEZmhEZlNKWkhfeEx3d2E0ejV1MXhCSk9XS044N0tiUVB2aU43aUlqN3BrMXVvbU5iNzJrX05CakJBbDExVGM2U2NRWm16Q1RocDNzVU1vc1VyZE5SVS1ETi1JdXJieHBFOTlMRlhOcmZjZ1Nlc2h3Xy1BbmwzU2VZU0ZuQlJpWGZlcFF4ZmFNdkFR?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-01T11:55:44Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "le probabili formazioni di cagliari-genoa",
+   "title": "Le probabili formazioni di Cagliari-Genoa",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzVkU1JmTGI3aXUxYmw2QlRKdFNtSVlndjRRTXJjdmRkc0NtcEY4bEg5aDU5QVVSOWQ4eTlBOWdOZnp3a3pTLTN3dGxuMnRlMTE1YXZQaXRaS2Z6QUZJZjNOVVZXOHg5V01MblhxeDRLalRDSFBJTDBlMFA3U2t1V2o3RzlIQUFZZVJ3TGpQTjZ2bW9tWnZvVEhR?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-01T10:40:52Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "fiorentina-lazio, le probabili formazioni della partita di serie a",
+   "title": "Fiorentina-Lazio, le probabili formazioni della partita di Serie A",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVU9MTmdSbDdZV0JyZFliS0ZzWVVvR0ZQNmYxQ1drcEt0OFYtRWthQ1dUTEpWQ0ZfSkY4bUdCdTJ2ak5KZ0staTRGbzg5V0NKQ1RvWFAxdlFXajdvWUxWdmpyemxfZzhndEVMTnE0RTd0TnZZcW1QeUswbDNOaFZqRWI1Tk5POUZGNlI2cUpaQ0RMcmdDNk1JeGZPdUg?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2027-01-01T10:08:43Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "romano - lang indispettito da de laurentiis: cosa chiede il napoli per cederlo! la verita su besiktas-politano",
+   "title": "Romano - Lang indispettito da De Laurentiis: cosa chiede il Napoli per cederlo! La verità su Besiktas-Politano",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejR2RjhMT1ZUVXFFSG5LWGdsRHJqem45eXg3R0N6dXZ3RG9pZ19DYlhlS08wYVVTbHZFUFZOYVpkcUIwSWVoX195cmFoaF8zU1JRRUNhcHFUcnRucTRVT0F3VnVYdGtXUkFGWTJScnV3VzRHUmpKbzl4RURxUkxIZ3BNNWctSzctZk1PLXFDNNIBlAFBVV95cUxNS0VtaTVoOU5kNVVhYlFnbWk2Q25SbmhYMGhDZ2pHM3ZQRTJVcklMZEhxTU9JU0hsaVpMREVSVFM4c21fWEpabmNSZU1LNmZnaUFSZ0FlajRiVDliVEM1MjIwdzlpUVhaNXdCWVc4dmgxZ01FOFZnZmRfSXlGRERlSU1fWnRNTGY4Wk94a2F3Sm5ieTdh?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2027-01-01T10:00:13Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "news",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "endrick saltato, e ora? diallo, tresoldi, scamacca o un centrale alla gila, il piano mercato del milan",
+   "title": "Endrick saltato, e ora? Diallo, Tresoldi, Scamacca o un centrale alla Gila, il piano mercato del Milan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTC1ocF9TeGhIakwxYmI4VjRyM08yeHZFU2h0WDVNZGY1eWpiTWZzN0Q4enlDcWR0MzkzZmtjcGU4SVdacmdUeFJXalpteTRiMDAwbDdVUnAtUERxMEx0YUhhbEdhb3plSEZ0b05OOERyNXRmZGJOU3lZQVZfODlZV0dob0RJTW8zT1RmamNIWnNTVGxxcjdQaTdYR0Z6X1VQMEh5TVJnRWFMQUJWcHQ4NnJEZWdfWGx1ckRvaGlfRdIBxAFBVV95cUxQdVR1blpqQUdMUWRCMUxTQ1NrWUNuYWd6UDUyb1phay1tRFlxdmFwYWZhcXR1VWgyZ1cwYl9OTmZ4cWExd0xDM3dKYjFjZGNZcC1PeHZKanpCcWxLMkpyd3VibDA4c3MtcXlwaDN3S05vNlRuc0JCVGNfNUYzYVNpUUdLbzh0UXJ0YXdnLW1QX0VSN05YTGUwT1N2ZmFfQnBGTVR6S0tPbEVEaFprdFNyUEIyc2huY19BRDluM0VoZklVVnJ4?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2027-01-01T09:00:41Z",
+   "players": [
+    "Gila"
+   ],
+   "category": "infortunio",
+   "first_seen": "2027-01-01T13:30:37Z"
+  },
+  {
+   "id": "milan, modric: \"futuro? mi sento bene, decidero a fine anno\"",
+   "title": "Milan, Modric: \"Futuro? Mi sento bene, deciderò a fine anno\"",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHFmeVFkczlGUHE4Um9sV2RUa2J3SlNoU1JiRWNEZUdhdExwNEE2U2FkcHMwX1l5bFpJWlJab1hHMC1kOXd4MVN0dVNJeFJfdkZ1Q01pcWNOS0ZOVHR1M2pLX2kyM2VvYldwdE1DcVlFV3JMTC1sRnZyMXBnTjN5YzRzOW14X0tuMzVFNzlWUmUwMS0yN2pIWS1aZmNwRkdYZHRlbEFUcUhnRUdzaEZsazZCSnl2cUpoUmfSAb8BQVVfeXFMTXVUV0hrb0pWVXpZVHZUZkQtNzJGRXdiNDM0NV9ucFVMMVhWajNOY05mdE9wZUgyeThoVXJtYS1yWUV3dE5mU3NHX2w0VGZCaFFzb0o4cm9aTTdmQ3o5V21WS1BYVGZSYUUyWWxIUVU4WDdvQVQzb2l1UFZicnd6QVcxeDhMSUJ5WVk2WTB2SXNrR0ROSXhiM0Ztc2xYQno3RHdlRVRKbVFDajJFNkI2QXdTSmlETHlmbF9laTJYZms?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-31T18:00:00Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "modric: \"milan, devi vincere trofei e la presenza di cardinale e importante. sul mio futuro...\"",
+   "title": "Modric: \"Milan, devi vincere trofei e la presenza di Cardinale è importante. Sul mio futuro...\"",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMkttTFUtLU5NMktnLUVwYTdTV2hrTUsxZWlCVVJDVEQ4d0JoWlVOMEJfWGZuM0FGd2RSZlZGTTZGYU1WR1VGMm85R3hfVGVUYUlGWlNOZGlrdk1XTkMyNGg5cEFucHNqMUdDRENONmNaN2NZOTBHbmtZWHQ5bEZIU3lBVWFmR2RmQ0RVWDhKNjVkbU9kaXRvWGtQbHJCckNEOEEzTWg5YXVrOGZGVUt6eVlUTTY4TF9xaTQyd2JSS3Y4N3dobHAweHRVU0dxTk1ySjRrSVBSWndwSFd6U3oyOUZ2LWNtb2xZRHYyNVdwejNXOEhpOEFMS1Ntd9IB_gFBVV95cUxNUTFBVEl3eUUxamthTHZmVzFGcjdJMDlXc3BhamgyX2dTcnU0cFlWeUpLcFdRMWhEbUlIaVA4OGd5Q2I4QmZ1QUpTM1VHek9LX0RiYXg5LW5jTUZCMWNOVGtmVkxOeFJsanZzOG9Kb1gtZGVuMFplc2RLdFNtNS1XQ05aV0hmaXRPc1Q3QlBMVy1WcEdoUGU1YVAwVVA1TnJpNHp1TzUyQkNKUWZYU2JRSm10bDRaTC12U2ZSckllUXZJQm4tcW0tc0txeXRkRnpRaFhmNVJKQWNfZEZvYmxhWWJkaWhEeG9HSVBxODR4eHEwSDEtY25DbjBraDMtQQ?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-31T15:45:00Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di fiorentina–lazio",
+   "title": "Le probabili formazioni di Fiorentina–Lazio",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUExRlVCWVNST3R2SzNFMjZSbDVnN0RPSDc2ZGFIZk9sTTU5RUx3M05McUtRZm04MWRGSGdZY1BPNW5GZXF3SzcyMU02ZzZLTFRhUVJXWi0zLXJhMEtfSG9Od3NuRVM3MGhtcXp4Q1pBYjVmOXQtSEtCcmhvWlVuX2JWS2lEZmJ2NU1fV01JWTNiUQ?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:24:05Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di cagliari–genoa",
+   "title": "Le probabili formazioni di Cagliari–Genoa",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTjU1bmFjY1hMSk5kYUh4a1FPRXNYYWlMdnlfaXUwZnZuaEZqcko2aC0wQl8wN3ZOOFY1SEtTZWNWMFZWcXhDY1R0VnpMV3JnNUxjQkhxWUZLbnpVYmh0dVhOQTAwYV8xcDBNMkVWTDVxMHB4ZU9yQUxOU2x6ek9vNlc1S2tKQ1ZvX0o3NTZ6Zw?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:20:13Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di udinese–atalanta",
+   "title": "Le probabili formazioni di Udinese–Atalanta",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWM1aFZESkJucVgtNzJSWE1vM1ZUaGpMOHY2aXVweDFNc09aYjVCSVVYcWpJOGxjMzhfd3hMZ2tQOWg4QS1BQnBsNEtDUm9ZNmVTc0JhaWg5OU9uY3NDVFFxeGJfYkt2X2VLaVRpeTlkSlFaUk5qaTRIczdQUUxVRzhhNmJZNUpfYnE0a1hvcEVUQQ?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:20:13Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di roma–frosinone",
+   "title": "Le probabili formazioni di Roma–Frosinone",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnA4bW5yTE9TTDctN1VqcWpIaWVHSVVnMUwzM0hnSXFlVkZnZE1hWjhucGhjSzFtQ1JaNTRaUHdoUGt3X1pLNVp1cW91RzhiNy1rS0hkeGN2N3g1ZUZHbk5SbnFGTVdGYjRQY1ZmeUlVMWVUS1JNRE10aWVpYVpmRF9iM0xWTFg3RkZRR2lLaw?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:20:13Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di monza–milan",
+   "title": "Le probabili formazioni di Monza–Milan",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1ZDYXJON2tvZ1d1YUNNcGp5dWJSUWluWGl2Nzc3bFFkU283MDE0N0FhR3FHUTZBZkthWHhIMkpRaUo2TFVXTjV0cW5VRXpoM29fb3NvSUtWZnA4TUtTRk50RG9WSXNxNXlsVUhkYWlPV0ZHaVpwaGNscmZXME5DTjdQTzlRYnI1MjFN?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:20:13Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di parma–napoli",
+   "title": "Le probabili formazioni di Parma–Napoli",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEtzckp4ODdDVjdwaFA4WjBFN2gxbk9HeUxzcmNWLXNHLTcza0h4Skc3MFh4aERqV1lNWGQxSWhEcVFlM0VGbVdrU3dHZDAtMUFQYlh5b1Q4dTY2MkRfQjdEYTNncDgtOVNVQVJhNXFiR0JvN09XT251TFNUT0VjWXJJLU03ZGkyekl3Uw?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:20:12Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di bologna–juventus",
+   "title": "Le probabili formazioni di Bologna–Juventus",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQekFKLXliMzhCeHBLbE9fenRjZlpXNnZwQnBKS0dtUWJjUmJiZ1cxeGIwVGJKdThQUjhhX1Z5TXpzRFp1Z3NVU2VUNEh5VU8zTTkwdG5lUk5SU00ydU1UWDBKczZSQ2djRjhWWXRfY19pUzhQOExIM3ZBSDNQX1FmdmlCRmhhalIxSEwxZ0xsVFpWZw?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:19:37Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "le probabili formazioni di inter–sassuolo",
+   "title": "Le probabili formazioni di Inter–Sassuolo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQclpXdm5Jb3BveFFwcFJ1djdqSVpYS2lJQmJ6RGEzSEo4bzFNbjA2Z05oc3dCNWNoSDRGcnQ5Q2tHY3pHOXFGRTVQcENUQVBpMVdkaFdqREIyZFU0eDNMd0xRTERDbEtCT2FLT0h1NnVydmFmM3d5OEZBSGhwMm02ZU5lQlBhSXF4Wk9QNUl6TQ?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T15:19:29Z",
+   "players": [],
+   "category": "formazione",
+   "first_seen": "2026-12-31T20:29:11Z"
+  },
+  {
+   "id": "pulisic: \"amo il verde di milanello e suono la chitarra. ho dato addio ai social. e su trump...\"",
+   "title": "Pulisic: \"Amo il verde di Milanello e suono la chitarra. Ho dato addio ai social. E su Trump...\"",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWotZUZYb3h0QVYyWmU1UnRzUG50X3JCRWhlMXFzcU9KNkc0aDFNaENfZHNqR3BROGswRGkxYXNmQWdERVAwcHlsemdtbjFsMlotN25BZmtZSjJHYU1pVjZxUlBCaGg5dUUzVE5SZVZFYzdlTEpVM2llenBlRkFHbkowR3VTNi0tS215NzcxR3RFcVlvNDh1VW91N3ZyRDc2aWdZa3R30gGrAUFVX3lxTE1vWVBNNGM3U1A4WGRRYlBrVEZNZFlGSUNaOF82bThpbUcyV2NjMkZybldZQjZvVjhRTTFTMjJaYWpZYzZaUUZTaXNtTmlQTWZsMzR2NS1CRktMLWMxODdnNDBYWVJRV0hlMXpVU2lKNGt0RVJBT2ZIbmJwOFBFWURuMzJzZlhCT0tiV0VoMk9mT3hvY1R2SlphOXJCazNYbTZFTEstcTdXaEFZYw?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-31T11:54:42Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "modric: 'milan, torna a vincere. poi pensiamo al futuro'. intervista",
+   "title": "Modric: 'Milan, torna a vincere. Poi pensiamo al futuro'. Intervista",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjVWV20zMmJfUW1tSGZRa3lNRGFaUHdldWcwZzJGY0JVSjR2bXNreHlDdDZMY1ZOYVRqMkQ0SC1fZVFIbEJfalp0QzlnU3EtUFQ1U2ZvTGNLRjBPN05vSThtazVnWlRxZE4wc2VNRVNiYWM1TDJWZWEtTUlOOW4wbkppaUlHVm8?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-31T11:29:12Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "breaking - e fatta, vitinha lascia il genoa ma resta in serie a! ecco la formula e i dettagli del trasferimento",
+   "title": "BREAKING - È fatta, Vitinha lascia il Genoa ma resta in Serie A! Ecco la formula e i dettagli del trasferimento",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaEVhTFZoXzMzaXFUSGk0Tl9zTS1pUGozV0ZOc1hNM0RDMzhBaTdWOTE2RTRYSmRwVllBVWlTNjdXcnJsVXhUaWFmblA0NG5nS3ZwOUNtMmlqYlZjUk9jeDJmcVV4NXdoRVN5cVNUYzc1SGhDMG1WRzVkUm5rdmlRcVJWQVJsOUdHRVQ1RGVqMXLSAZYBQVVfeXFMTTVmcU5iMTFtUTlLNHRpbjhVMG43b240RHVDdXZBY1FLU09tOUdnM0tLd2VaajVST09xSHNQMFJWOG9jcmtZdm1ROFhCRHpmLV80Z2w4WDlvM3ZVMFJXb1pGNnhpWGdPY2tNUG84S1J1eElaZzJ6N3JKOWlIUHBCZlQ1aF8zQzdoT2IwbnZ1SkVRSWoyUm9R?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-31T11:15:48Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "il como fa muro per ramon, davanti uno tra zirkzee e camello",
+   "title": "Il Como fa muro per Ramon, davanti uno tra Zirkzee e Camello",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR2ZNYXlTdVdGcHprUTNQODhsbmhlU1dZbW5pYm9mVEptRUdDQzJtOUlySTBadVBwaGlXSWtCbGV1UE5ocGlENUtTVVdFNk0tc09jUWl4VE1yWEcxaVRvd0xVeVpaejNBT2ZrME1RT3IyTExuOGR3QWJ3dFBnWUg4dkxkd05VczBXNExQUVFabnlRX1ZKMGlqeXkySDNCUEpfZkdSTVRPek9ZZjJpeE52NXAzU2J6LWc0Q0ptRGFuUU9ZS1h5djM0bmcwSnLSAc8BQVVfeXFMTVM5MkVWZGpBam1mVk1jUHhoX3kzSWZZRDlIU0NMQXFaUkVac3FweFY3ZXV5VTJ6YnpTTnJvRXROTFRVV3d5ZFRGY2dqMThNYUZSZzZDeGtvZzRRMkl2Mmt6R2gzcWZxdEhJQlJfNU4tV2g1VGRiUFdfbGlLWWNLVTFLam9OX3V6THJXQkN4WS1hak14aVR0MVJXbDFaN0FLaDdPMFJRZkc5UU9mM0w4Qk04LW40OUx1YTU2Mk91aEMxY0JIV1RzZHRXelJ1dWZz?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-31T11:10:00Z",
+   "players": [
+    "Ramon"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "cagliari, e fatta per l'arrivo di vitinha dal genoa",
+   "title": "Cagliari, è fatta per l'arrivo di Vitinha dal Genoa",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYXV2WU80dDNCVVB0UkNvUTRVRFV4Zlg0d2JkcUJnTDBGZU5uNkRINkFBWnRQajNBb0IzRGRrM0p2c205MkRLTlFTYUJiWXU4UjZTN3ItOWRobFJNbWpYazloSzV6WTVaVG5FVmh5QWo3VVZNa2pvU1RlQUhUS1FaRm1xQVdpelluaE9MQWhaMEJsdHVJMDIwdXJveWN0S3kwdmY1UEE1MlJ6VmVvdlHSAbMBQVVfeXFMUGRSaWVVM2hHUE8xMHhING1IQ0RrdWI1RXpzdk4zaGhPR0lEYnBMS1lqUEZPWmxZeVNrN2NXaFZGMUxOWFRQX3Y3eDgzMVhqU2VLZERuanNzeFVoLTJtZWt2MWZST2VKS1BrRVd2OXRuUTJpRU9lQl9kY2UyalVzTldnSVVCeklBTnNsZkplaWZpUHROUXE2SUZkeFBKaThZLThEY3AxNWdYcnhuTjdSYTRqQWM?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-31T10:36:00Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "milan, pulisic: \"endrick e fortissimo, ma ramos segnera\"",
+   "title": "Milan, Pulisic: \"Endrick è fortissimo, ma Ramos segnerà\"",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUVBVkFoSkJEd2ZYQzM4djA5VVVlREdpbUN6a1VPYk92VzZRaHI5TEJEWDRqeUUxbmFwNFpyUnZvWGp2UkNhWFQ4Mm9zRTBrN2FVVUVQc2NBU0lKMFBSV3hIZ3oxTTZBV0o2cGdQbVF5VUh0VWliMG4wY0NmdnRiS0FWUGlsNVZhQ25HSC1ETk9ESGExdGVQcGlJdldsd2dfdUdISU9HZGdCWEE4UjBna3ZBeFZqUdIBuwFBVV95cUxNRWdOMy1vbVRYUWJ1OFdQRUhNUzR4dlBkTlFUdnBWaVoyT21WSlJNT25HdHBaVmViTHhHZjJsSUdmYlNscVQ1Qzk0VW1GZmNaaTczNHlrQnN5ek1zcjNMWi1lYk9KellwdHA5b1pRc1dCbXhSUkJwdFdYWm45Rkh5TXdhd3JRdzY3WW1rbERSOWFvRlR0amNPY2c5Y3cyQ0VkTXdFQTFQSGI2UVJJeVZZVS1iZW83c0NfblEw?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-31T09:00:00Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "cisse fa meglio di pulisic e ramos: ecco perche il 2027 puo essere l'anno della consacrazione",
+   "title": "Cisse fa meglio di Pulisic e Ramos: ecco perché il 2027 può essere l'anno della consacrazione",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm9xSlFRUG50bEtVODdHQVl0R3FkR0pHbmN6ejhrbFYyU1NZWEJ6Vk9sNUJuZ0p6R2w2LTd2NVpJVlN6RngzS0d5ZFNMNjRsQ20weWtOTEFHY0NQZk5DRWxOT0NlTGMxUk9LRG1pSlBfcFRCcHFfR2lXYUVlSlVCUG5BMjlxYVFoV0wyYzh5UXRpa1padGU0S0QxcmVCeDdxdE5qMUpUaWQ1VzVKTHdVTdIBtgFBVV95cUxPaVR1bTZlV3I1Sm9sWWVjRHVTLWwyRlBSY1YwYW1DbWhDQVBRY3pkVHZ4U0tLME1GaFprLVgwLTFSZ251aXpEVUxJLXRYY2tmQUZkWGhPVFNnWWtYX0pWbG9OQ0xJV1JoZXVWdmEtemxhdGc2UzMxR25qNFZqZ2h6a3hlSkJSek44S25qQ2NJUnN2YlcyUldJNEYzQzVWT1V6RG0zVkVkZmhua3B3X1dWa1YzTjVOZw?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-31T08:02:00Z",
+   "players": [
+    "Pulisic"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "modric: \"sono molto felice al milan, rispondo cosi sul mio futuro! vi racconto amorim e cosa mi piace di lui\"",
+   "title": "Modric: \"Sono molto felice al Milan, rispondo così sul mio futuro! Vi racconto Amorim e cosa mi piace di lui\"",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekhlYUpiLVJPbk9aazFXNGNNVG43ZmR5QmNCdFVac0NIN19YN0NURk16T3BlOXVoVkkxd1YwQTY3M2tBMDRRTjFObi1nQ2drc2FlbE5ZMDhkcFJUdVQ3S08xXy1jaGtxWU5JdFg5d3lyel9HSE0zV2ZFSXRuYVVoME1hdG5MZVJMMkY5Nm5wQXZueGxxNDF2Z9IBngFBVV95cUxOLVFaU3c0UVZUWW9Cel82VzdjQ2ZhVmJGWFpsZnc3eGtLZV9EdVQxLWF3WXEtWmFXQTBjd0hXc1dpWTBZcWlwSTFHaGNWMXFPcmRXZzNYLXR5YkRXanRGVnl3TVpVSlliazljRjc5Q0J3UEJwaEVtbTZtMUlEMGJGZVpPcEtBSVJxZXJ4N2tsTWRlWWpDek5nM183OUpHQQ?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-30T23:00:39Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-31T12:57:50Z"
+  },
+  {
+   "id": "woltemade cresce e la juve studia il piano per trattenerlo: ecco quanto costerebbe",
+   "title": "Woltemade cresce e la Juve studia il piano per trattenerlo: ecco quanto costerebbe",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGwxX1RoYmRyMnhiS0JfZzVfZ1oxczljSEJva3lsU29QUjdackdXQWJ3b2lta1RqeW9FRUhYRFhsSUZZaDlnOVhyQm43STJrSHV5a1BEVENtY2NxUTlDNUFPRzl3YWlnT0xKaDZFRGFmRWFLLVRxOVJXc0hZQmN6c1ZhcHUzdXJyLWpPb0t1X0J5MlFPMDJhdThlRDhsSnczWlowbnZubExTS2pOM3J4MjZRMU9qeW_SAbwBQVVfeXFMT2xTNFhmcklNbTU2WHhQOGk3OVZRdlFMbVZLOVkwam9WWi1DWTdRSVVneXR3M0JBNGRoOVg2QXFISmlGV1pnMVh0dk5pdVJ3Q2J5S1FTNmlrbWcwQ0tQY3BIdkNaV2w2cm1ibm1DVkVtY3gxekhad1dfRWZjOF8tR3o4MWRJd196cktxU04xRE1aTU9vYjhTXzFhRElTd0tMYVA3R2tHa054UUJnSTluWGZONDk1dnlHS09FRnU?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-30T20:03:08Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T20:10:15Z"
+  },
+  {
+   "id": "inter, dai rinnovi di calhanoglu, thuram e bastoni fino al difensore per gennaio: cosa risulta a moretto",
+   "title": "Inter, dai rinnovi di Calhanoglu, Thuram e Bastoni fino al difensore per gennaio: cosa risulta a Moretto",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zZXN0TmZRSjM1TUJDVTdCOHBhSU9UQUtwT3VxVVhGY2U3SXV4Rm4teWNNSEpIc2h2dHdYUk84MkQ3UEJ4RHlkLXprTXJONjZqVWF1TlYxNUJaZlBwTi14WndMS0YyOHJLdGNkZEhhdlVOZXBCYkV0TGlEOEzSAYIBQVVfeXFMTkdYLWhPZzVjZC1sSG5Td21jc1hjUTVlNG9HNmEwaHEzM1Iwa1ZYZk9YVmNVM1huOGZ0bXdYdnVqbkhfNjlsRzAtUE9uczRzb0dad0wwLU15NWlIQkR0Z2RpNEppR3l2RmYzTmFDaWk1SFo4NDg1SDVUd1BSUUswOERvZw?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-30T19:00:00Z",
+   "players": [
+    "Bastoni"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T20:10:15Z"
+  },
+  {
+   "id": "woltemade: \"voglio restare alla juve! kolo muani, la pallata di spalletti e dicevate che non ero buono\"",
+   "title": "Woltemade: \"Voglio restare alla Juve! Kolo Muani, la pallata di Spalletti e dicevate che non ero buono\"",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWnRiQlY0MzZQM1Q0TVlFSGV2M2xwWi0tS3VtM3VxbUplVzZQSUt1czFtMFJnZHlUNndrZ19fVHcyWjJRYzNNR3N0NE9RQ2pWN2dKc0JkQUVHWHFDejhPN0YtRGhxbHRCNnN6UThyaF9MWXBSdm83Z2JKQkpJQmZoemx5M0lwd9IBiwFBVV95cUxPc1Z4Q2tvSEM3LXJpVGwyMFFJM3dMQ3FmSG9uVURBQmRhMVd0TThSSU9LRzA1TzA2aWhqc0RnbEo0ZUp0NUVuMm9EMUI3Nkd3amliRjhhdW5aM1hac3RmVmtLY1VHZG1zV01BU05URWlMUTNsYnJKV25hM3BoS0s4T18xcTlLT2c0Qmww?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-30T14:15:39Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "woltemade: 'spalletti? e' un grande uomo. a torino sto bene, vediamo cosa accadra in futuro'",
+   "title": "Woltemade: 'Spalletti? E' un grande uomo. A Torino sto bene, vediamo cosa accadrà in futuro'",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWt4VFZqNFNLQVZhZ2JtWVFraGppVVd0Z2VFRzBOSGZnRWJwMWRKM3VPSlluSXBjV0F0Z0hHZlBPcVpXYU9DeEtReGhwMTgxelJGcHJFLW81a05Ob3dwVWpPZmRpZ0R3czNtdElaTVVXMGRaV2lnWHVNZ2NHZTVyV3VBOUlvNHRQdkdYYW1xZnI1RzVvcnc?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-30T10:03:39Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "juve, le novita in vista del bologna: conceicao favorito su nico. koopmeiners in regia",
+   "title": "Juve, le novità in vista del Bologna: Conceiçao favorito su Nico. Koopmeiners in regia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUdzc2YyTmFBcHlvWF9PZ0ZacTUtS0pYZmEtVG5GUkRWS2o0Z0xBcHdDcGFEaGs2VmV2czZwZ00wSGZlWkxzX0NvME1mYUtYck81S054UkJXTDlEajVWU2hFdWcyMXFuREpodDlFWEd1TFFUdElVWXVjOXhvRFhrS0p6TnhYU1kxRW4zSHk1WUVnX1otd0Y5MTQxTExqTzBRU1VCaFlrTFc0bVHSAbABQVVfeXFMUHlobGp3M2dEaUt3X3FITTM4cjMxUGo2S1Rqb1EyNExsU2c5ek5adzRMZ1JnTGNEcGVuQ09mMTVCenZRUnZWcU90ZHJTUTM2ZEk3R3J1V0FRUnp3RGpPcWNwV0poMlJoS0t0d2hjTFg3X2Vpd2phemp3SkdzZGRrOFJBU3ZwSS1ESlB4d1JCcGNRMXE0NVFaOFV4M1I4M3BtZVNxcldBd3hBT0ZIeExpREQ?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-30T08:54:27Z",
+   "players": [
+    "Koopmeiners"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "il rinnovo di calhanoglu, le riflessioni su akanji e il bonus bastoni: l’inter deve sistemare qualche contratto",
+   "title": "Il rinnovo di Calhanoglu, le riflessioni su Akanji e il bonus Bastoni: l’Inter deve sistemare qualche contratto",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZ2V6TVhBZlk1UVJ0R2MxSWhnRS1kb0JMYm9lN25MaTI2MnlaWlpxMnk1aUR6cTgwZXN1MmlBRnpTdlBGbkxDeG9qMC1oS3JMbWstd1hMck9EQ29KcDdocEhOcGhydTNLSzhFN1dkTW5KOHBXM2F1V1owcDFUZnY5bF9NejNWdlk3QkJPRGFBYVRZbjctRUhOZDFVZ0JVdWRscHJrdEg5MV9aNHIxVGRYeTI0dmp6b3JIUDVNVnIzaEtYX3Y4RFNkTFRBTTI0Um1kYWRpVVRPSzR0N2RaQmwtZHM5SGtITjZ4Z1JPNFl1N2xFY3VPTGRJdklIR0VKbWpGZVFOR1JtcnBRYktmb2hxS3VJcGhDeDNzeEpqaGVnVi0tZ9IBpAJBVV95cUxNYkFNM1h2TmpLODRsODFkY3VsTEJzQ2d1X3d4cFdRcVllTTJNNUNsMVJ1Q200V2lvLVZiZG1UNGRUdld5NDN5R1BhbTZHY2tDN3RiaXJubVZDcXJXQUQ4ckdpY2lwRVBJcnczN1Jzdnp3clIyc3pmUGhfZ0tROURaM2JFdEJXRlpQSkVYVWRHdkVySS1NZUU3cWwwem1maHRzZlp6UThvOFY0LTV6YnhZNWVpX21mZnhYaG9PM2lKcjNYNXFVcE5EbUNMRHBfU0YxUlJZSnlRdnp0WVlPYnA5SDFRWW1pT3dDNmt3TlRWdEM0OE1Nalh4UHBQaW1Xd2ZOdmxuOGFhMlN1NFk0RTA2WEtjNmVFQU1jbEpiZENIeXlzMGZu?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-30T08:31:00Z",
+   "players": [
+    "Akanji",
+    "Bastoni"
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "koopmeiners, dalle valigie pronte alla juve sulle spalle: la profezia di spalletti e quel 98,9%",
+   "title": "Koopmeiners, dalle valigie pronte alla Juve sulle spalle: la profezia di Spalletti e quel 98,9%",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWVRVVUxxaENIYm16LUw0cDNQT3ZfTVhPNFpuX0YwV1Z6WWpnandLS25kbHRDRjhyTjNza1otZ3dhQzU1WkRDbGNhMXBtcG9oZjFpT1pXMFFZUWJuT0dRRWF2cDRxMnlTTC02Y1NKWWlpZmtaYjBKQUltZmQ5MU5fQkRsUW5xT0pKQTZHRXpZM2VoeUo4WEk0UHYxTFJZZE5ObEZlM2VQeW5EbWloYmJLRHVjVGxqX1BsbE9hZTgyQnlTeUMzMlFGcWE0dFlGMzhKNjduaVNCcUwyWVlLT1I0UXFmdVpoc29SekJJWUgtOHFoVjYzZC16bDczMU4tQTDSAYICQVVfeXFMTmZrdDYzY3g5ZHJBdWhlMGNXeE51WmNPYkpOcUxXVlFfdHVrV1QxYWtWMGtleDBYSWtkNlhuR1hGbHkwMWs1UTREU182aWpfS25neXRHYVNMM0YyUmRJejVZZlI1TkI5aUVzcGhOWGdoeDJvSmVjd2dkUnRhWXJDYzFRcDRDY0tTRURocGJOaFlpbjZiOWRWMXNCUS1CRkh4czc5T1RINndtVF9WWGg2alBaNzFhbE1WbXhxMUJkZHM1bzRFSWl1djViT0tQSWp5T3BjQnNJYUFxamRTeDRPYjBZeU1KOGRLcC1ieHpyQnVVVTBHOHBxSi00UXJxVVZzdWl3?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-30T08:26:06Z",
+   "players": [
+    "Koopmeiners"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "juventus, woltemade: \"grande connessione con kolo muani. futuro? spero di rimanere\"",
+   "title": "Juventus, Woltemade: \"Grande connessione con Kolo Muanì. Futuro? Spero di rimanere\"",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzhpY1g2MFQwUVVxOVRNRnJHN1pzM0V3bkRfYUdnb2ViZmhwRUJaeERMZU04VE93ZTdhWWU2VzUyVXNZMVhZaWJLUjBvSjZ6aGFmMkZwZXVaQjJvaFZpR2hhZEJtb1BIZWhsVEV1OHZyYnlVR0FLMWRGcWlGREhsV18yODhBTERZQWpMT2NhV0tQT0d3cDlCVmJUbnVRYUdFallZdF9XelNYajhWQmZuRFRWUDNTbklpTzlZTmh6YUJzcTBkWkVYLWdEazM3TkxQWURjclRFeljSAd4BQVVfeXFMTkdobklGWWg3aHNEMm9ITHd1T2RXOThmdEhrdEFPX3pQQ1B0eXlBS2hLZWJCbnQ3X0ZjR2JwaEQ1NzJXQ3ZydzMtQXEtTTR2WF9FSW5EbnpRTE9qZ25nc2JLbi1rR3dZM215N2F4V25RVy1HOUNWN2dtN3p6S1NsUXZwUnAzUl9iMHRuMWxFSGthR2dEMmtBdjYtRFMxN2hPdWVaVGxYTXhPb1FYZEloMG01YWt6RVZ5SG9iTll1elFMQkdzVkZ4WDhrMjgtNklWRFkyU1ExbkU2XzV5QTJB?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-30T06:51:00Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T20:10:15Z"
+  },
+  {
+   "id": "woltemade: \"scrivevate che non ero buono, e ora? meglio la moda che la play. spalletti aura\"",
+   "title": "Woltemade: \"Scrivevate che non ero buono, e ora? Meglio la moda che la Play. Spalletti aura\"",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXcyS3Y1YzNzMUFpcFBKYkdnaHI5VU9pSkcxUkwyQWxvUjhjdnBUV2p0UmZPbHJnREZnRXlsank3QXZZa1h5Y0Z4dEJucmZVXy1XNGM3YmNCSEhLeS05b3JneWxWWEFyMk1nVll3OXVOdlR4Z25xN1BNazJwczloaUdQVjJ3UmJIN1Z1TG8xZ1k0bUtDcEdRY2M1RFU0M1NSWmplSTlXNnQ0aHdEVVF5UXVfQ21nNVXSAbwBQVVfeXFMUGF1cGI3LThaSkUyd3Z0V0JQRmhDdW5reWV1cUJabUcyX0lmeEczQnJ5eHgwU2hYSnRyck94TF9sc0VxalhwbHJYU2RVblJ2a1RTVnRCM1VsT3dQOENTbHhUOGdmZTlKdXQ5VFR3SVdWWlZkRDZKWENVM1NwbG1NbHotTnFvOTVnTlVFdVpuNmptZVlpLVdQT2poUFJzVjVwRWJCLV9ZcTRfVGwwdm9nSXYxSWV0V0ZyMEZzczc?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-30T06:45:19Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "cacciamani freme: adesso vuole di piu",
+   "title": "Cacciamani freme: adesso vuole di più",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODFNbFJXWWZ4b2xhSGdqWGl6YTllTHFfb2FNakxTZ0EzMWIwME5aejhRVmZmMUduWlNGSGRqN3pCQjJUWTRVWkM1SmttSkMzYmhtdEpMdlF1eUVIUUFST3p6Qm1uVmVvdmFCRnl3cHU2MDE0Rkczdmh5d0ZsVl9aT190VEdGbnRJR3p0NktlVnZHcnEyVWJxUkE5SlFnY2NvLXR6RERhUGNqcWVlTzU00gGyAUFVX3lxTFBsZHZObWl6NGJKRGpKejYxMzFKemlXeTVqaE81M0lJd2psTkdQTGxodzJXcDFoOFhrUlZMTmRmdUhVLXpCSWU1bGw1azVjZ3ZMRVVKdjdkSDdvaWFLeVdTVlZZMFVSY1N1SFBiVE0xZ3hiV0lhVkJ0T0pRd3hRaV9mV0w3X284QVo1elZULU1iZ3lGeU5NdHhpaHcwaTM4UWd0Z3JjaWRGbVRHNG1vVWRpVnc?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-30T05:00:00Z",
+   "players": [
+    "Cacciamani"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T12:42:08Z"
+  },
+  {
+   "id": "maignan a 'the bridge': 'spacco gli armadietti'",
+   "title": "Maignan a 'The Bridge': 'Spacco gli armadietti'",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOamFHTk1adnRmYXFveUtIYmtfanc2U1hlWW1kX3hQYV9rbFBWbFlwYUlpaFA0aEwzaGZtcUI4VmYxTzRqaHlMSVUyZXFzazN2a3prVG9uZmVITmI2anQtdWF3SnBGM3drOFVxUldOQnViRkhrbWRDV0FJeDRoNVJUalFrSWtIRzVf?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-29T21:37:15Z",
+   "players": [
+    "Maignan"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-30T01:49:35Z"
+  },
+  {
+   "id": "maignan: \"quando mi arrabbio spacco muri e armadietti. i compagni? non picchio piu nessuno\"",
+   "title": "Maignan: \"Quando mi arrabbio spacco muri e armadietti. I compagni? Non picchio più nessuno\"",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSW1lRnNvZlA3ZUVESWNIaGU1Q3FKSUZyWHZGc2dhUUVXRHhmRWh3Q19NdnZXX2dMTGN6OXpNVUxOdGhDZ190WnBOdFZNWFpXUE1lRFBNRlFxZ05ucUdEWl9Ka1R6ZkYzRUhUdjdZaHIwTVhWNk1sX3RVTWVLWHVPSXNMUEpXaWk4UWFWcW56Rzc4eUtnYjY4bzBfZWxRdlk3c0lIWmtXdV81QkNuSmVxcDFOdW1SN0xmQU5n0gHAAUFVX3lxTE1TMHhPNlMydUZMMThqRDllRTVJbEJpczBKQXpobzQ5NjdoVHhPZG9tSEEtSlJ1cFM4X2w5c2k2LVpPaWRPZG03ei1ETDlfYzNZeGNhUXZLMzFfcHVZQVA1YWdpNVJPZlJkZzVoVXNKXzdlWm9qVkoyMnNJNXNLa2MwY1JyNE1BMFowNTFmY2FTRGNRZDE3cmVvZWt3QmMzbzA0SVVXQl9jTUVVbEE3Zk5Pb3drSktGaUxaR0ZLMloteQ?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-29T19:53:17Z",
+   "players": [
+    "Maignan"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "rabiot non ce la fa per monza-milan, ma svela un retroscena: \"maignan spacca muri e tv\"",
+   "title": "Rabiot non ce la fa per Monza-Milan, ma svela un retroscena: \"Maignan spacca muri e tv\"",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdmtvSUdUWi1EbTVNVjM1eDFvaGp4ODVmZ3cxZktpMm8zdDNCb21remI4U2s1MFUyb1Z3dmJCSmJ3T3RiUDJIYkVjNHJaM3I1bHJ2Q3Z6STFHc2tROGt4bmFyZ2dDcTRyXzVwSHpPUl9tSk80aXY2NHNtLTltZFZDZmpvYkhTZ01JdkxOVnBQTnN0aGpmRXlsXy1KRmM2LWZ1dWVtb0NOd0ZmVkJFTEdHdEZrYTJxZ0hwaXlhbXhVajViNExtcjlXNUFEVGlrUFR3SEFSb0puWjhjbEFEQmFjc0xrNTlGTThxMDFRcVdR0gHwAUFVX3lxTE5XWUZFUGhNZHhBTF9CUWxGTDZkRW9SNUU0Wmg3cFB5N3BRYk5LSnVGR1FJUGxRd0kyYWNtRk9oeG16M190U3MxLVZaX0R2MTIyZlVSZXNnMTk0b05tbXZkRzZvQWIydzRPNmpXbXpDNmdrRnlMZ3FPaElZQzZjVGFiWGJ6cExhUVpaOEtHY2lILTV0RDVmMlQ5ZmdFY19CWFVEYzd0dTFNa2lsSTVGb2gxVnFady1VWXVXT1o1NWlnN1dhNUZPdEprUUFrQmluak5mRnlXRHkwTkVmSEk0TmZKUDEwcVVQV05uaGw0ZE1UZA?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-29T19:00:33Z",
+   "players": [
+    "Maignan"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "bastoni, barella, dimarco, pio e donnarumma: il peso di gigio per un'inter... nazionale",
+   "title": "Bastoni, Barella, Dimarco, Pio e Donnarumma: il peso di Gigio per un'Inter... Nazionale",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcy1TQnRhSlNhSDRsSkN5Y0hERHFxR0R3MS1QRmI2T2FtdklDcmVNcWwtXzN6Y05YOUlSR0dZcDdhUHNLU2YzWmNqaFFfU3J5ZjFzdDR3b2RkRURjbUd2UUtIUE9HeHNISS1rdGhDaVhsM0J3XzlYZWVhaW8tMXFHOHhkREd6YTJuNjFoY1FBaUVPdVNLNkp5LXBqdE1ObTRNVTJNYWtuTVdYU3g3bWFKdVlZUFJKbTk0NlHSAb8BQVVfeXFMT3JBcmVid1h3eTNKMGVNRlZLYTZ0MHRwWGs4VF9oNEVCZlFUVjlfbFlGcDJETThKUFE1S3B0Sjd5Q1dBRkJiQ0JzU3hhcUYtNV9Jd3k3NnFKZzJ6eUdPYTZLSy0xQnZQX2ViXzZ5eWxkRktpSzdKcXFreGZDRDBVUFJLMndGUUdmUmVlUWU4RUU0UG5wbzdrbEFUclJELWhpRTMtdzdzbjJiai02ZDNyQ1h0ZUVyR01yTHJXRlROVG8?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-29T17:00:55Z",
+   "players": [
+    "Bastoni"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "da inzaghi e sheva fino a \"baila moreira\" e modric: dieci cori cult dei tifosi rossoneri",
+   "title": "Da Inzaghi e Sheva fino a \"Baila Moreira\" e Modric: dieci cori cult dei tifosi rossoneri",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa0FCWmNUeThHNjhMS0IxeWJUNkxUcFpxbWJmOVE5R1BwZlJSRHdNZk5Mczk2ZG5WZEJsaXU5azh6bmtLTUJGWTZLVHZBMVVPT05vZHMyQXpHYTVHejNSTjdEVkV6eURwY2NpYkRHNkpPaExxUFpIemwxeS1pZ2lPSWVNY3AweHdfdGxob3BtSGVsWVFWMmVBTWV1Z2RyNGE4d2Q3aTRNa0NFLWVKckRvV21FdXZkZDFkQ1d5X2djYW40V1BITkJ2cDlyelpFOEQtc2JLd21GaEhXb3ktd0V1T2h30gGnAUFVX3lxTE1jRlBsNGlmaWR3SENsSHJWcG4zVDI4ZS1mUFNKUV90LVdNYlBxVFhteVEwOVNrNGkxTTVxMEJMOGRUMVJfSW1kOXpkbHZVZURxWlhLMEM5TzJnbHhQc0tUcW9wY0ZnUXI2M1RMdjhaVExCNUJ0b3AwSXRfVzk1aW5MZTRtZW5FdXc4NHh6elNyVnBuRXJHSDdfdTVHankyWlNqT014NWRj?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-29T16:00:40Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "breaking - vitinha pronto a lasciare il genoa ma puo restare al fantacalcio: c’e l’offerta a titolo definitivo",
+   "title": "BREAKING - Vitinha pronto a lasciare il Genoa ma può restare al fantacalcio: c’è l’offerta a titolo definitivo",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkRVQ0xBSUYyY0YtN1J5a1E2bDFOM3I5T3RhWmlULTFsNDdVR0hTVHB2RDBGQUYyWkFTbEd6bGZjd0VXUUo2R0VxcEhFUGhLeEEtR29UUzA4czVkRjJIZlktbjBpRVp6Yk9r0gFwQVVfeXFMTl9wX0hZajVBYjZyNlRZTHprODFXcHlPR0lPM0d5bVNfMVVlWksyeDYxRVVGV2lPb0xDUi1HWEdMMkotazRQSERaaUg4dDFBRDRHWVR6WjJ4WEFYMGdPU1hudWV3SGVDdHp2U2owSklqRw?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-29T15:15:13Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "modric si prende il milan sulle spalle, camarda punta a impressionare amorim",
+   "title": "Modric si prende il Milan sulle spalle, Camarda punta a impressionare Amorim",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVUtYWnhlT2RLR29CTEd4VWdENmNKeXpRUlRHMEY2NkxTcTdEOWtMU3pMWEs0ejFkVWNGZmtIT2VfeFVJbDhRckdTOW56dmJlR3RlOUxJRTJBYVJJVThLZnM1a2dhbXQwRW1TY0NpZGVCaEVJeTNyb3NFYnJpNFNCNVducXZ6bXI4djNqM1FQc2t4OGNHZG9nUnV6Rlhwb3h1MU9kNmRPc0VSNndmSzQ3clI0bUUyS1ZVVWlXc3Myek5QOWRrNUR4RmdxZlUzbnRwdFNCcVJfNWFSenpUVk1EUVBjSdIB5gFBVV95cUxQX25RblA5NTBFc3lLMElpRmNYM2ViTDExbkZjODZ2a2VEQXpJNEZ4NzdkbUdlZlRiamtCb3E3V2Z4SzAxMldoT0xsSW13SGNJUjc0RWRHakJSVVRCSVpJYXNLdnhBVXRWYnFMeFRic21WTktVOVJOZUhGUkNNUk9obURxb1NWQ2VSMzJYaWc2SzJXWWowRy1QQjIyQWo0VzdKX3dkdGJjazNfdFhZTV9BVkwwZkZQbEVpVGg0Q2xNN2tlTHFGeWJLbEtFUUdYT0N6MzhsdGRqRVR0YUlfT19UWHB3cmZ3UQ?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-29T14:42:31Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T20:56:21Z"
+  },
+  {
+   "id": "lucca al genoa, ci siamo: arriva in prestito, firma a un passo. vitinha verso il cagliari",
+   "title": "Lucca al Genoa, ci siamo: arriva in prestito, firma a un passo. Vitinha verso il Cagliari",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWXpyWEJudUdvbWRrc1ZRVURrd3pZZEpiYlkyVUhfYU04Q0ZGSDM0SERzZFBObHVlNWpHaFo5Tm14OEREc1lTaFl4d3BGb1UzVzJXLS16cnROSzBKY3lEdV93aGxNLTdMWTlBbi1kbUxJVkFiZ1dsOW9OTDBPX2o5SDdDczBTMDBDUkxXMnBSWUxubEU1bzFaaXRGTWZIWjdNc2RiZkdjbkMwMkZ2Rm9yRXhZanp4anJkNFdXN0Z3UWI2TElqYzE5QTJKV2dMTmlndWNBVXlXWWt1VmpmVmg0MUdxbnJ5elNjMWFWMTU5eEM2M01YVU14N1RiY9IB_gFBVV95cUxOOGVRdWN1TEt3SnoySG9kX3lyUVdxWjNCeUdISnBIaWZaTC1samtuNzRyYnVkdGNQcWxWc3pJS3U1SWZzMy1OdDVCaGF0ak1HU3JLUjBVRjVEQVgwVlliUlh0YmtwNlMwSDE2Q3BjdUwzbzBwTHRLVlM0LUlvNkp3NWlDaXFfak9FWXNmcmFJOXF2VXFmNFVzOGNFVGdNTUZkOGw4dGtnR2swNzZtdkp3OHlGMkxxSTNXWXBFWkwzdFgwT2x1RG1pa0dmN3Zyal9TdVk1MUpjWGlOd3pyOU1XaUpYZXJRZ3A2dkNyYlFzZ0hnbzlVN3FFR213VlNsUQ?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-29T12:27:00Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "flash - vitinha pronto a lasciare il genoa ma puo restare al fantacalcio: c’e l’offerta a titolo definitivo",
+   "title": "FLASH - Vitinha pronto a lasciare il Genoa ma può restare al fantacalcio: c’è l’offerta a titolo definitivo",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkRVQ0xBSUYyY0YtN1J5a1E2bDFOM3I5T3RhWmlULTFsNDdVR0hTVHB2RDBGQUYyWkFTbEd6bGZjd0VXUUo2R0VxcEhFUGhLeEEtR29UUzA4czVkRjJIZlktbjBpRVp6Yk9r0gFwQVVfeXFMTl9wX0hZajVBYjZyNlRZTHprODFXcHlPR0lPM0d5bVNfMVVlWksyeDYxRVVGV2lPb0xDUi1HWEdMMkotazRQSERaaUg4dDFBRDRHWVR6WjJ4WEFYMGdPU1hudWV3SGVDdHp2U2owSklqRw?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-29T10:45:13Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "vitinha al cagliari: la trattativa con de rossi e quella sfida con il genoa",
+   "title": "Vitinha al Cagliari: la trattativa con De Rossi e quella sfida con il Genoa",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM2N6RHlEVndWRzZVcmZ0d2lEUEhId0Y1aWJlNW5VMkhIdmxycDk5U0t1cE43QnBiZFlDZlN2RDRMZExBZ1I2UHBzWnRpWTRuN2xSOGtiMjUyWUN6RXJzS3pMdkRBNnBzYjZGNlREV0tVSkVfU3ZRbndaWkdpanduVUJsZGYxenJ1LXZ2M0wzS0p5azdOVHIwRktSclM5X3JvOXJrSHhjTlhwaFhaLWZFcS1pblowTUUtTVJLbFd3RThNZDJKdFA5LWp5NjRmdEVHa3JwZGdzUTl5Y2NubHpRaUprQndubXFvVnU3NkZEM25Lczl4TkpVa9IB-wFBVV95cUxPOHJLVzVYV0JCdlU2d0pTbmtocFVUaWs1b1ItUElZa3RtSjdmRlh4aExkY0o1aWd1Qlg2Rm1WTTYtOUpWZXlsZ1Q1czdMLUtkOXgzdGw0T2pOVnhNejFtV1FILVJ6bzdRcGFOYzJaUGtabUtTSnQ5QnhoSDdLbEhmeGtKWlZIT2NqUUdtVmxOV3lQNl9RektDOHNwMU1uc0FBeF9GeW1MTWNoOTVFX1hVeFpjUWNWTmVXb3RfMUY4SFpZYWl6eG0wcnMwX3BwMlptd0owM0pBQnhIMDFrcE5JOGR0ZHoxUEhKdTNKNEFOenlhTldxS2JfQjdRZw?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-29T09:55:00Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "cagliari, appena 11 gol e vitinha praticamente preso dal genoa: yerry mina adesso e piu vicino all'addio",
+   "title": "Cagliari, appena 11 gol e Vitinha praticamente preso dal Genoa: Yerry Mina adesso è più vicino all'addio",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZnMwRWlpb2Z6cTRxZ3pUTk11WkdmdU9wamRNS3Y0SlU3Y3hCNlZZbVh1b0JjcjFJRHNsT0ZZaTNYSmlPR1NJMzhtNldjZWNkTjFiM0QteFpOOHZ5azB2dG1TUWtELUFHNmY2eUJrZHAtdFRBTEFUODJxdHFYTW1OWmdfMVkzdXU5RDdtUGtONks2Q2FvdkVGQkZhTkRVS2tBXzlKR05PUF92OXR0RzZCc3NFNnZpMTNQQnJEdFBUNnFmR2NLRFVOTkEwdFotSE42NlA2U3B5bVVHYVM1Q3c0dWFZYmhlZ3Q4YlY5WkJvUjltLVlGblBibHFB?oc=5",
+   "source": "DAZN",
+   "sky": false,
+   "ts": "2026-12-29T08:44:26Z",
+   "players": [
+    "Vitinha O."
+   ],
+   "category": "gol",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "como, ramon: \"arsenal e real? non ci penso. voglio fare 10 gol\"",
+   "title": "Como, Ramon: \"Arsenal e Real? Non ci penso. Voglio fare 10 gol\"",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkdwRGd2Yy1fNnl3NDRZNmkwRGRGLVZQaWZsQnNDMzlKZVZHLWtBMW54U1BpWms0SmNOTDg2MkpPYnFwOWp4UWFnbjh1Tm9YRnZNRzFKTUk2bzRKOGN6akFibXZRRzdvNXNGU1hURWdIcTFObTlDVS1LcldTMEZyaTh5Wk1jM200dk5MMEhBd2lnTjNpWlV4RW8wckZKNUJjcUlIYUFOTktwMGFwX25tWDhITTBnaVRDbzRiWkdR0gHDAUFVX3lxTE5rWDRreHoxNzl0QlNJMUxxazVxX2dTYWRuVzRrZE1JRXd0bHZ5Z3B3V0tfS2w2Tkl4MnBmMjZJZWg5ekRhTWhfMzF2VkxOS0RiNmh6UVZ6dUNUWXhsbjF1UTJTQktHR0ZIaEQxVW5qajd6alQ5UWVuYWxaZkNtS3V6MWZJb2lfQkkzd2Vob0JwY2xTaDZnSVZ3MGdfNEdVUWxCRTMyQlpaRWd2MWdONGowQ05fQmlfand5V0c4X1Jab3dpbw?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-29T08:32:00Z",
+   "players": [
+    "Ramon"
+   ],
+   "category": "gol",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "gotze esclusivo: \"io alla juve, tutto vero ma... woltemade e kolo, vi spiego la coppia perfetta\"",
+   "title": "Gotze esclusivo: \"Io alla Juve, tutto vero ma... Woltemade e Kolo, vi spiego la coppia perfetta\"",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTFM4ckF0WXNUcHdjUkdJX2lqNVRyQ3Fid0FUV0dzbm0wRG9xZTVMN2RnRFMzdGVvM0YxREJ5eHdhU2otbFpGbXNUSlZfclF5ZFJlWGU5bzBTN0JqdXgzaUc1RF9XZlJHS093UE1VUGJZbzZiWG9NMnRjX09jd2VfTVR4aHhmMkhHanBPeVFPMVM1OHRzcVRlODdxMF9JWVFaVlExQWVuVlhtY3pIZkgtMzZqNEV3UzdTME9ubk54T2FKQlZPbi1NZ015NmJabHRiaEkwUXJYbUNENWxIcDlQS0QzX1FyY0RSXzY1LThiWlJaaVZDVHl3ZtIB-wFBVV95cUxNeUwxYXY0S3hwSDBNc0ZfdnE3bkl1dVQtS2RNdE9RVGFyNTBvT1JWaGRFTjR1Y21oeGR1NnlsMklRTnMtMkJidHZ3WDU0LTRvSmlobk1jdHFhaC15cTFUeEtZcTNqUmJrZ1Rjbm1tbERobU5xdWtrUHo0MjJtcEk2OHA1M3NpT0dkQkdpMWxFYlIyQnN2TXVLNUh1Y2E3MGZaTFdnSF9OcU9FUHNfNGVzb0NhYXhEamMtWGRXMFNZbzNqSlVVNk9uOHVhMWIzdXExS2Z5NXo2OHRIQ3pUaGNEZUVVS25Gb19yM1Y4bE5Sdy14VWVGVWoxeVZnYw?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-29T08:18:00Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "infortunio",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "woltemade brilla, la juve se lo gode... in prestito: la posizione del newcastle e cosa risulta a fabrizio romano",
+   "title": "Woltemade brilla, la Juve se lo gode... in prestito: la posizione del Newcastle e cosa risulta a Fabrizio Romano",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWZfc3pCMTRYRnlGb1YxeG14RG5MVGtvZkJVWkllOEVPcF9WVTRMSXBFWEplai16OTFPb2J0WTlZazNrOVRaUFk0VExLaEJjR1huOVdiYUM3dEc1czdJSWNLTjE1WERwdTNkX25HUWZIYXpvcGx5ZVJzUHJnaVc1UThWbXpfM3ktSG1vNF9XU0Vmc0dob2FPT1dmMDV4cmc3QVR6TndoSF82TlR5S3Yyb3BnUlZFak8yLXBpampocjAtc2vSAcgBQVVfeXFMTVBnUmV1ZnF2RlZKa29GTkN4SlJUSFBYTG9SOTNmNHIxU0pRVHpON0R4SlBIZEFBU3UwSWRsMWJkSGpDLUQ2WWJseUZ4aWRfMEhYM2Q1WmVneTdiMHplZTNEMnM4LUJBZGh0aWpQcFN6YzhpVzNqWG9pZ1BDcGliRjdFS21ycE1NcF9DdTBoLXJ4OGY3OWN6ZUtWMjMtVzQtdXNpS2hUQ0RlWHZ4NERpQmgyX29NM1k0ajMwUFZZeVJCekpRc0dCSWo?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-29T07:25:31Z",
+   "players": [
+    "Woltemade"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-29T13:26:12Z"
+  },
+  {
+   "id": "napoli, david neres torna in brasile? occhio al palmeiras",
+   "title": "Napoli, David Neres torna in Brasile? Occhio al Palmeiras",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamZ4WUZycl9ETXYzdjhmYkdmYzZ1OTV5T1ZVSWE5TnBPcTB5TW5BSEtlZ0xkaXZrdVQ5QU1NWTYxLVRCTXJ2UzR2dFgwVnVydlQ1UXZ6R3JRcHFhV1E3WmxYUmNDUE1NQjZfaTBDa3o4NXdtVV90Z0x4SG1UNGdSX2FfUUdNOGIxRU43Zk1RNDFhLURndWk3RV9FVnBndmdYREFKRERSZE9uS3R4dnZhQVFqNlXSAboBQVVfeXFMUFV6clhFOUFIbFpHTjNMaWFDNm1XWHU0Z2RqSnh0MndiVDM1Q2RsZVFfVTFVcjM1N0F6VzdrMjNLenJmMG40VzFyRTJIb044Z2t3bzNVSFNxa0RRbWZuSG14VzVpaUt0a2V6eEpfMUtlSnEza1VuYlViZmlQN0t0S0M4OWE4cTZPSU1hOWtFTGxDc2hxSnAyZzN0dEliREdPa1dBMlZVeTN0VFV4SGNQYTZSeEpSZU1kVlJB?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-28T20:28:00Z",
+   "players": [
+    "Neres"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "flash - napoli, de bruyne ora a un passo dal psv: nuova offerta! rrahmani, politano, andre e zirkzee...",
+   "title": "FLASH - Napoli, De Bruyne ora a un passo dal PSV: nuova offerta! Rrahmani, Politano, André e Zirkzee…",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakVON1Y1RFVpdm5WZWV1dTdfX2hEWlhWUzFiSkhQOVlJNllsTVdaR2xkZXBhbW44Zzl1Q2hWRmNvVVQ1a1FLUXBaS1FUbkdjT3dLOXI4S25Oa0FtQk1tNnZiNm9GZzZkNlVmMER0VXlIZldnUzAyanIycjdNOExLRnU2c9IBiAFBVV95cUxPSno3UjMtWjB4dWdIY1MwUGpyckJuUzhGUFBtUXRLeGh4YVExQXBYZVVXU1MyR0tob3FrVE44aDlNZEdqOUxaN3R4QzkwN2ZfQmx3NlMwNmtlR0dqZGFMbllGaUNqeXItMGVJWkVORXRPRWNCekJaRWpkb2VtOHpkT0U3eW5lZS1F?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-28T18:15:23Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "napoli, su neres c'e anche il palmeiras: offerti 12 mln",
+   "title": "Napoli, su Neres c'è anche il Palmeiras: offerti 12 mln",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFFWdXZtemZJaFJ0NzVMWVJOVFRReW40UElQdThmSEoyUU1EZWpCaDNrZTJhSklGdW9MVURyTWVhd2x2a2JyU2R1OGV4X2RTUWNJTFFrY3IwVWh5aXR2TFBMYkcxR24zWURXcmVVNnM3MUxsX2FnU3czQ1dnYXJwdzQtUmJuQkpZOUJKTnAxbDlLUk1vU3U5QS1veUhaQmttN0dMTnRsQVBLSXNGWFN3?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-28T15:18:22Z",
+   "players": [
+    "Neres"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "inter, inizia il mercato: jones e stones sulla lista partenti",
+   "title": "Inter, inizia il mercato: Jones e Stones sulla lista partenti",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzVtRmowcGhMOFJwYmFraExPOGFBcjBwQjl3bWQtdnFYXzhpc2dWZ2JNUWJIUTlvUzBMZXRvSE1fRkppbEtpek90R1c0RDdxTlVRb3RvMXRUeFpPSFA4eFNQYTNWTWs2OExjaGJnY25qenRWZ3l4ZkdXVTZta0hxYS1NNkx4b2htX0tkdmp0ejloY2kzdlZEWXJ0T1BmYlV0VWxzLU1KY1YwVmZ1NXZVT2s3NTdkT3FkeW9iZUU3NE1scTVOQjVOYk9ndHhaaG8?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-28T12:36:26Z",
+   "players": [
+    "Jones C."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "mercato inter, jones e stones con le valigie in mano",
+   "title": "Mercato Inter, Jones e Stones con le valigie in mano",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ01jRTBEbEFySE03LVBTOExTOW9sQ2NjcXpBLUxUYThlTE9iMWpmdGF2ang5LTBJWGV4ZUFXQlBzOExUaGZmaUhUaDhZRFh6cU4tX0dhY1FvQmdKZGZVWUxhUUxGNzZTekRGckRORm5hdDE2YnNucjZ0RGFzMDZRWUFJNmgyMnMzYWFfYk5IQlBwMEVSck5XajM1NzZBamFTTDRsRXJCOWdBb1BJUXphR3Y1cEhsLTdPU29BNm9RX1h2V0NnUWhTWGQtTHNNUQ?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-28T12:34:39Z",
+   "players": [
+    "Jones C."
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "ds fiorentina: \"mastantuono? parliamo con il real, resta a questa condizione! atta, mercato e 12 punti inaccettabili\"",
+   "title": "Ds Fiorentina: \"Mastantuono? Parliamo con il Real, resta a questa condizione! Atta, mercato e 12 punti inaccettabili\"",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUxLZm5DMkM5dlNRaUlfVERBSGc2eWtCVjNJa3gxdy1JaTJUbUZVUzRaQzlSZGZHWmR1OVoyVjhwdGcxREhFNU5Gd1dOOE5FNWtSRE9yc0szdGF1Z09KN1AtWWNSUm1PZ2xLek44ckkxb0poXzVVc0haOGc0dGtvWkhUaVJwZXNBX2FiVTRzOFZ2Wk1WV0p5Szk5SC1wZHk5YVFYQVlVdFrSAa4BQVVfeXFMTjVRNVFQcTlaczJMMU5YWFRzVWZTdVA3MXNLX0RpdkpiNEgzRXRDaHh2alJhZUxrRDVJYzVpZ3hpYmNzYkZ0ek1XY2taWFFnRmhHb2c3bG01czkweFVBOTdVLXR6YVhxX2dpZVdoQ2tjS1hVOW05cWRjUWs0TTFrU3l1YkhNOENlZlBDekxTYktkU2dyYzVPTktfa1k5VGg4VXJCQUxkZURjaDh2WGh3?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-28T12:15:41Z",
+   "players": [
+    "Atta"
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "endrick, il milan non molla e cardinale rilancia il progetto: da van dijk al dopo modric",
+   "title": "Endrick, il Milan non molla e Cardinale rilancia il progetto: da Van Dijk al dopo Modric",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM05XYWUtMzZVNHdlbVZYVWRieURHWkNDa0trb3FpN1FPTHlMaVFCaHU0alNWOVh6RU9mYW5RRVdYWWVrdUNLbHkzYTFDVzUtRm5ieHFiMm9IbXptM2FsYUp2NnIxdW9MWVJ6LUxsN0VrcGFrVjdMSnlXb1NfalI5RTJvX1B1Y1YzRTh4NmoxaGE4alF6UDNYN3Q5WjA1MjdUc3A4UnMtcGtuY0dwSWg5YzdzT2dRczYzUzBsdlhkcWFKU1F3Z1ZwaHFKYUNMN1I2dzR4TWExaDJNQjNHbUNmanFYc1dTZEt6OWVtWXZaNlRJUdIB9AFBVV95cUxPdWhvcUNxYWpIUzlhOXh3U0J2Z1ZHb3RELVJzRGRBc2VxQ01zdFdDLXk5RzhuS3owLU5vYVBZOTFPWUxGbFk0bE5US3gyblREN3JWcEpSaVctXy1oZTdaTldWUnUwOGotVzRIRmVubVZxQktjQkl2cS1HMHB1ZHJsU3BFakNyNDN4YlFFZUNaWXYybGxXSW8xN3FWdGk0QlVjb3h2bC1jRXF2ZnNRZks1RlRxZ2tBeTRGblB3YVJUeTNnQlhQRHBudTZkMFhSSDZlOGlUQ09rZW1aR05NM1Y5OThnRUpOMTVwNEpGNUNlcEo1Mmp5?oc=5",
+   "source": "Tuttosport",
+   "sky": false,
+   "ts": "2026-12-28T09:28:00Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "jones e stones in uscita, l'inter e sempre meno inglese: puo restare solo spence",
+   "title": "Jones e Stones in uscita, l'Inter è sempre meno inglese: può restare solo Spence",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSEh1Vi0zazZaSHR3Yk9uUE0zSi16cUw5SlFnMHFpRmsxM3VUdElfS3pXVTI5bnFfY2h1N0d6a2VMVEpiV3VLUjlJU25jTVBNaEpjQjVmdVlqamtOV3Q5TmZSRE94SVFZVE9sYzVxRzdZNjB4QjMtWmZhTURlMk5nX3R1a3FxZE1sS2dVM2x1RmZMV1BDRVBhdmpFeWZwVzRQYjZTSllCN0xUSHhfMzdsT0xKMjFYeXdCMmt5SnhFNW5ySm11clc5ckZpUDlZS0d1aGNERnQ4dnpGcHN3bTFMdkhxZHUyNUZDRUxMNtIB7wFBVV95cUxObXZnX3RVNTE3MGY4bVhOTVY4TXVTUjljMGJSMUg3TlhJNkdLU3lqZEVjR0Z0cUVzS1hlT0FHZVMzMnh5ZnV6VTV4OHpmR3MzLW52c085WHRTWXJ4bW04MzUxbEpndlJOTGdJYllMMFZ0UVVWb0hvSWdnUVBPWGdGdU8zTXE4VDNMLVJJb29xQ19WNUZMV2NxQV93M2Q4c0Rmc29kNy1QNDNTd1ZFU2lIWHktVTJHeERrR3p3SGhzYUdMVFJfZWFDN3pVZmlMd2dZU05uamM2bHZaQ0p5NS1TTWF5ZS1xazhKbzFWMVVlcw?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-28T09:03:22Z",
+   "players": [
+    "Jones C."
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "milan, modric puo restare anche nel 2027: la champions league puo fare la differenza",
+   "title": "Milan, Modric può restare anche nel 2027: la Champions League può fare la differenza",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQm12VjBjLU4tUjlRcjV3b2FSQ2NXQTAyVnNuUU13YnhJdk5mbndWNjJHbkZLckg4eWxiNEtDY3UxdU9EZUFnY2hkdlV5LUc4LVpQT2RRTEdEYUhqVlV6QjBlT00xTFVBOXczY01xZ3FRckpRZV9UMmh4T2U5R1RjaEsyWUNGdU1NNnRTZVVoYlhRanhwcW1jZkt2R3VnVEh3TlBHSGtpYWVUTWRzRU5YQ0xHaEJWSFU3U3FCcVpsbEFyaXEyR1ZqMHhIZWtPN01vYXdFbXhhYlPSAd4BQVVfeXFMT3NIa0k1V1RVYWZ4dWg5b0QxVjVZTDgtLUFVaHprUFNXNUZVd3d6QzZWZ1EyV19aRklCZmFIRzBvSHFEMVJ5aXN5ajR3ZVJuUGRJZFFsUUYtcWY3OXRqazJqVF9MeGpmVFMzYWE0QU5sRVRZT2x2Vlo4MGpXX0FRSURSZGtuZ3ZVNFpYNFFFNGVVOWEyZHVZc0dweXJ5VFlTVFB1NWJsMDVWanZ0UFpwSzRDZVY5amdOelZWTEY4ZnhndkZrbzhzcXVud3phUHNMWlhKdzQ0bHdxMkRCeWxn?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-28T08:42:00Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "modric, voglia di milan: spunta l'ipotesi del rinnovo per un altro anno. e si accende la pista che porta a kovacic",
+   "title": "Modric, voglia di Milan: spunta l'ipotesi del rinnovo per un altro anno. E si accende la pista che porta a Kovacic",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQVk9fUUFQZGVvUmVPcWVhNWhsbDdwUXROZkd3dlV4Q0dULURrQm80UFpTNGZxRXlOUmVobGZfa1EtZk5pZkZzUGpyOWUzLVFSbWxmelVaMEZqa05GM3Uxbi1KNnhIclhzWXgzVy1mZWJzMkd0VWo0SENzdGJuQTZPcnFCdXkzOTlHOUpKVTdHWG1NcTFWOEoySDkxZ18tTW1hVkFscndBR1NuVnVPTVNNeThRTWNqbUhCbUN6WlZUN3FaSFU4TFpyWjJYTTVTdk1kcnpFV0ozQmVMZy1SNi1YWS1maEpaMXA2UTRsWHNiV1U2Wm90T3FNNUlBVFBWelJDRG16MUJnZ0Jidk5lc1ZSSVhJazJMOXBJTUxGMtIBnwJBVV95cUxQQU1IN2lqazI2SlpGUnFPTlZfSFJaM3pISkwtY1lGc2JseHBkV0d2RTQ1Mmo1X045ZkhPdWtHVURJSVJ4SWNBdW95SjI4aktCT3k5TzBuTmF3NHhSYjRBQ1NXTHBEcEljbENfb0lPbmo4NTFHRHZ2cDN3cWlwVEpXazBtN2hGd01ET0JNTFhkd0l1Ymtwd1RWTWR0aXJHZ1BWcmVCVzFOWDZDSlFHQ0NqV1AxVGpDT0dsaW41Z3NURG9DbDNuanlsY1Q5Q2dsOE80a2FNNk4wR0g1Q3pXeFZ4S2RqdFk2SkItTlF6YXhja01DYk1Sdkkyd01XbkpCa0gyYXgyZW9zbGx2ajVDMTNNRXlSc1VJbVE0Wk1tM29zaw?oc=5",
+   "source": "Corriere dello Sport",
+   "sky": false,
+   "ts": "2026-12-28T08:27:05Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "mercato",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "il milan vuole blindare cisse. come? alzando l'ingaggio. e modric...",
+   "title": "Il Milan vuole blindare Cisse. Come? Alzando l'ingaggio. E Modric...",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUk1dDlzQVRvWnhMdHJnYWVqUjNQdm5xVEkycGwyWVRtdzY2dGRXcWJhYmlmemZqbDJyeWFIVDNDRk1VNW5oc1NaVExkcmM0cmxBSXhJdVAyMVYxby1RZjFEMlNQTVFFa0xJQTR6YVZuX2tmZjNlS1Z1eGJieXh5azdCRGdsQkVtM0I1bEJ5QlNJdzJGSmhYNXVCT25qdllrUXJBYk5kN1d3TUlaWkhzZUN5VdIBuAFBVV95cUxNRjRDaU1XeG5tN2JnVlpzVlJDckt5dDVnVzh4bmhTR3RWQWZYV2JVWVdEOGU3RUFJZHRoTnJzV3p4VE9UdTNNOVdYdXRCc3NVanh1R2pMWmFZRnMwM0RvNy1vVDdqd3BzSXo3bC1RZktkS2xXUVdKdkgyOWVmaUxjM01nalp5ajU5emVjRi1MZlZsLXZLb2J1cjliQzVINE9qcGx1ek5CRGZWbHJ4NlFiSkhNOTA3RXEx?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-28T06:49:12Z",
+   "players": [
+    "Modric"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "inter, flop inglese: stones e jones gia via a gennaio?",
+   "title": "Inter, flop inglese: Stones e Jones già via a gennaio?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalY2VXNDU2J5TkcxNHRpMVhrQTFvX3JNVVhrR0c2VjItOXJGLXRJX08teTlONEk5X0tVc0dZT0xIVnpHLVF4Ni12RTA3NFBQUnBpNUZtUm9ka0ROZWpuMjRLbFVrbU1LUjJVclVSWVkxSGlKV3VVVm9ab3pUZ0ZLbjdhaWV3U21FdmdhY3M3NnNsNnFqZHItNU9QTzRUM2ZxR0I0NWRoOFpISnl5OGUw0gG0AUFVX3lxTE92U3lIbG53dUx3TzA5bWZ3QktNVVd6Yk5salQ4enhQLXZiMjJmSmUxbkVhVFhkU0pPcEtzbm9zeXNQdlJWaGF2eFAzUW5jeWJlS2Rsa0p0V0FjeDZHTzB1SEF0ZHhmTE9LYXJTRVpTemI2ZExOWE1BSVpwOVM3N3VQMkVhanY4RHJDcWlib2lrS1p2SnRzNS1lTU5NZDFTSmQyZnJOd1JNdUFrNTFRNFNjQmVILQ?oc=5",
+   "source": "Fantacalcio.it",
+   "sky": false,
+   "ts": "2026-12-28T06:33:00Z",
+   "players": [
+    "Jones C."
+   ],
+   "category": "news",
+   "first_seen": "2026-12-28T23:45:02Z"
+  },
+  {
+   "id": "napoli, si tratta col psv per de bruyne. su politano...",
+   "title": "Napoli, si tratta col Psv per De Bruyne. Su Politano...",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFJGNlViZDVSTmxuUWcyd2NrbVItb3BjcHVtYVk4Mkx3UGVobTM1dlU2OGc1NEYzcWxOSWF5ZlJyYktSZWNFbGhTX1JpenVEQ0hUX3FJOFlWUktqT1dETmhYS2ZfRXdGRzFldU1VbVZSTHlkTEZxOThaRnhqOXpMMzZ2aUE0VW9ocmRpeW9QSmZoa3BwNmRyMThB?oc=5",
+   "source": "Sky Sport",
+   "sky": true,
+   "ts": "2026-12-27T11:33:43Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-27T17:57:45Z"
+  },
+  {
+   "id": "napoli, il besiktas fa sul serio per politano. e col galatasaray c’e l’ipotesi lang-yilmaz",
+   "title": "Napoli, il Besiktas fa sul serio per Politano. E col Galatasaray c’è l’ipotesi Lang-Yilmaz",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVnJKZnlwVVFCV0QzQmttbklvTnlIOU9jeXRsSklhQ0EwRzNrSWowOG9IV3B4endNdTViNHJyaXRrTS1aUFQ2MFptcjdwYzFmdEZKUUlQMDBWV3hFUl85b084SE5iWXZaXzFwc3JBbFB6SERBclNqckh6RG1wRGxvT1NpTEFTTkZOcm1SMENNdWFQRHpWX1RldDloZGU2UGYwNnRPRUw0VnB4SmNaVmdYbWc1Ykk1azRQa3dYMFJfdTZrMWkxY2M4SzJhZmcxVmVVbldnSi02dnfSAd4BQVVfeXFMT2gtSlVITDZ2b2RKaE1TRks0S0wtcktHRkx3alNXNXVMR1JzdXUzVWFZQmNvbl93RzRWNU1pcmtlZFYtTlYyaE5jbW5UT0FQVEVuOHJOOGtLQk50Yks1aDdQcVpLOW5lVHlveDlXWlZNVzRSVkkxQmxzM2xIaHd6U2VHX3VSUkNtckhMUUhjRnpUdVJCWEtKUEJ6YkZrcUVXaWdWS0szYi1TTEVVaVVHRXlSV3hrVkFvU1ZxbHdnMjRxbnJTSHh5akZxVUI1WkhkOVhDaU9RSzBOZFFzS3Jn?oc=5",
+   "source": "Gazzetta dello Sport",
+   "sky": false,
+   "ts": "2026-12-27T08:02:14Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-27T11:41:17Z"
+  },
+  {
+   "id": "lang puo lasciare il napoli e il fanta: si fa avanti una squadra dall'estero. e il futuro di politano...",
+   "title": "Lang può lasciare il Napoli e il fanta: si fa avanti una squadra dall'estero. E il futuro di Politano...",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83dUVoenhLb2VQYmxKVnY3VlBXQXZCQXl1VDdSTjNpNjNjQy1EV2ExVlNFSzJYakVkZ1FmLU9ucDlrNV9uOHZzS1d0dS0tdE81ZWFoaDhsQlNIdFlUOEhKeEh2UnVnTk8wb2fSAW9BVV95cUxPTFFpZzZuMVd2bHItbVcwdl9NSEpmUzJEUXktb1pma0xyWnVVcFh2X2YxekhXbVAtWnFhVnlVM3NVY28tSXhrbmZyLVdEQkRDdlpDMjI5VVFIWjRqaWU4ZlREWVVCNDVIS2Z6d19ZWGM?oc=5",
+   "source": "SOS Fanta",
+   "sky": false,
+   "ts": "2026-12-26T19:30:35Z",
+   "players": [
+    "Politano"
+   ],
+   "category": "news",
+   "first_seen": "2026-12-27T22:04:39Z"
+  }
+ ],
+ "probabili": {
+  "Daffara": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Parma",
+    "away": "Napoli",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 18:00",
+    "stadium": "Tardini",
+    "aggiornato": "02/01/2027 - 18:01"
+   }
+  },
+  "Corvi": {
+   "stato": "panchina",
+   "pct": 5,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Parma",
+    "away": "Napoli",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 18:00",
+    "stadium": "Tardini",
+    "aggiornato": "02/01/2027 - 18:01"
+   }
+  },
+  "Maignan": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Monza",
+    "away": "Milan",
+    "casa": false,
+    "kickoff": "Sabato 02 Gennaio, 20:45",
+    "stadium": "U-Power Stadium",
+    "aggiornato": "02/01/2027 - 08:47"
+   }
+  },
+  "Ramon": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Como",
+    "away": "Lecce",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 15:00",
+    "stadium": "Giuseppe Sinigaglia",
+    "aggiornato": "02/01/2027 - 17:12"
+   }
+  },
+  "Lucumì": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Bologna",
+    "away": "Juventus",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 20:45",
+    "stadium": "Renato Dall'Ara",
+    "aggiornato": "02/01/2027 - 13:29"
+   }
+  },
+  "Gila": {
+   "stato": "assente",
+   "pct": null,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Monza",
+    "away": "Milan",
+    "casa": false,
+    "kickoff": "Sabato 02 Gennaio, 20:45",
+    "stadium": "U-Power Stadium",
+    "aggiornato": "02/01/2027 - 08:47"
+   }
+  },
+  "Scalvini": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Udinese",
+    "away": "Atalanta",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 15:00",
+    "stadium": "Bluenergy Stadium",
+    "aggiornato": "02/01/2027 - 17:33"
+   }
+  },
+  "Vojvoda": {
+   "stato": "panchina",
+   "pct": 60,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Udinese",
+    "away": "Atalanta",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 15:00",
+    "stadium": "Bluenergy Stadium",
+    "aggiornato": "02/01/2027 - 17:33"
+   }
+  },
+  "Zortea": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Bologna",
+    "away": "Juventus",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 20:45",
+    "stadium": "Renato Dall'Ara",
+    "aggiornato": "02/01/2027 - 13:29"
+   }
+  },
+  "Akanji": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Inter",
+    "away": "Sassuolo",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 12:30",
+    "stadium": "Giuseppe Meazza",
+    "aggiornato": "02/01/2027 - 15:08"
+   }
+  },
+  "Bastoni": {
+   "stato": "titolare",
+   "pct": 85,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Inter",
+    "away": "Sassuolo",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 12:30",
+    "stadium": "Giuseppe Meazza",
+    "aggiornato": "02/01/2027 - 15:08"
+   }
+  },
+  "Cacciamani": {
+   "stato": "titolare",
+   "pct": 100,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Torino",
+    "away": "Venezia",
+    "casa": true,
+    "kickoff": "Sabato 02 Gennaio, 15:00",
+    "stadium": "Olimpico",
+    "aggiornato": "02/01/2027 - 14:03"
+   }
+  },
+  "Atta": {
+   "stato": "titolare",
+   "pct": 100,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Fiorentina",
+    "away": "Lazio",
+    "casa": true,
+    "kickoff": "Sabato 02 Gennaio, 15:00",
+    "stadium": "Artemio Franchi",
+    "aggiornato": "02/01/2027 - 14:00"
+   }
+  },
+  "Colpani": {
+   "stato": "panchina",
+   "pct": 30,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Monza",
+    "away": "Milan",
+    "casa": true,
+    "kickoff": "Sabato 02 Gennaio, 20:45",
+    "stadium": "U-Power Stadium",
+    "aggiornato": "02/01/2027 - 08:47"
+   }
+  },
+  "Koopmeiners": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Bologna",
+    "away": "Juventus",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 20:45",
+    "stadium": "Renato Dall'Ara",
+    "aggiornato": "02/01/2027 - 13:29"
+   }
+  },
+  "Jones C.": {
+   "stato": "panchina",
+   "pct": 60,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Inter",
+    "away": "Sassuolo",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 12:30",
+    "stadium": "Giuseppe Meazza",
+    "aggiornato": "02/01/2027 - 15:08"
+   }
+  },
+  "Modric": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Monza",
+    "away": "Milan",
+    "casa": false,
+    "kickoff": "Sabato 02 Gennaio, 20:45",
+    "stadium": "U-Power Stadium",
+    "aggiornato": "02/01/2027 - 08:47"
+   }
+  },
+  "Pulisic": {
+   "stato": "titolare",
+   "pct": 55,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Monza",
+    "away": "Milan",
+    "casa": false,
+    "kickoff": "Sabato 02 Gennaio, 20:45",
+    "stadium": "U-Power Stadium",
+    "aggiornato": "02/01/2027 - 08:47"
+   }
+  },
+  "Politano": {
+   "stato": "titolare",
+   "pct": 80,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Parma",
+    "away": "Napoli",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 18:00",
+    "stadium": "Tardini",
+    "aggiornato": "02/01/2027 - 18:01"
+   }
+  },
+  "Diao": {
+   "stato": "titolare",
+   "pct": 85,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Como",
+    "away": "Lecce",
+    "casa": true,
+    "kickoff": "Domenica 03 Gennaio, 15:00",
+    "stadium": "Giuseppe Sinigaglia",
+    "aggiornato": "02/01/2027 - 17:12"
+   }
+  },
+  "Neres": {
+   "stato": "panchina",
+   "pct": 55,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Parma",
+    "away": "Napoli",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 18:00",
+    "stadium": "Tardini",
+    "aggiornato": "02/01/2027 - 18:01"
+   }
+  },
+  "Woltemade": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Bologna",
+    "away": "Juventus",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 20:45",
+    "stadium": "Renato Dall'Ara",
+    "aggiornato": "02/01/2027 - 13:29"
+   }
+  },
+  "Adams C.": {
+   "stato": "titolare",
+   "pct": 100,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Torino",
+    "away": "Venezia",
+    "casa": true,
+    "kickoff": "Sabato 02 Gennaio, 15:00",
+    "stadium": "Olimpico",
+    "aggiornato": "02/01/2027 - 14:03"
+   }
+  },
+  "Vitinha O.": {
+   "stato": "assente",
+   "pct": null,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Cagliari",
+    "away": "Genoa",
+    "casa": false,
+    "kickoff": "Sabato 02 Gennaio, 12:30",
+    "stadium": "Sardegna Arena",
+    "aggiornato": "02/01/2027 - 11:45"
+   }
+  },
+  "De Ketelaere": {
+   "stato": "titolare",
+   "pct": 90,
+   "flags": [],
+   "note": "",
+   "partner": "",
+   "match": {
+    "home": "Udinese",
+    "away": "Atalanta",
+    "casa": false,
+    "kickoff": "Domenica 03 Gennaio, 15:00",
+    "stadium": "Bluenergy Stadium",
+    "aggiornato": "02/01/2027 - 17:33"
+   }
+  }
+ },
+ "probabili_updated": "2027-01-02T18:12:29Z",
+ "probabili_parser": 2,
+ "serie_a": {
+  "Cagliari": {
+   "infortunati": [
+    {
+     "nome": "Liteta",
+     "nota": "Noie fisiche, assente contro il Genoa"
+    },
+    {
+     "nome": "Kevin Carlos",
+     "nota": "Fastidio ai flessori della coscia sinistra, assente contro il Genoa"
+    }
+   ],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Genoa",
+   "casa": true,
+   "kickoff": "Sabato 02 Gennaio, 12:30",
+   "aggiornato": "02/01/2027 - 11:45",
+   "da_verificare": [
+    {
+     "nome": "Kofler",
+     "nota": "Problema al ginocchio destro, rientro da fine gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Felici",
+     "nota": "Rottura del legamento crociato anteriore, ipotesi rientro da marzo",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Messias",
+     "nota": "Lesione di media entità al polpaccio, ipotesi rientro dalla metà di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Colombo",
+     "nota": "Lesione del legamento crociato anteriore del ginocchio destro, stagione finita",
+     "tipo": "infortunati"
+    }
+   ]
+  },
+  "Genoa": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [
+    {
+     "nome": "Ostigard",
+     "nota": ""
+    }
+   ],
+   "avversario": "Cagliari",
+   "casa": false,
+   "kickoff": "Sabato 02 Gennaio, 12:30",
+   "aggiornato": "02/01/2027 - 11:45",
+   "da_verificare": [
+    {
+     "nome": "Kofler",
+     "nota": "Problema al ginocchio destro, rientro da fine gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Felici",
+     "nota": "Rottura del legamento crociato anteriore, ipotesi rientro da marzo",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Messias",
+     "nota": "Lesione di media entità al polpaccio, ipotesi rientro dalla metà di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Colombo",
+     "nota": "Lesione del legamento crociato anteriore del ginocchio destro, stagione finita",
+     "tipo": "infortunati"
+    }
+   ]
+  },
+  "Fiorentina": {
+   "infortunati": [],
+   "squalificati": [
+    {
+     "nome": "Oulai",
+     "nota": ""
+    }
+   ],
+   "dubbio": [
+    {
+     "nome": "Goncalves P.",
+     "nota": "Problema alla caviglia, in dubbio impiego contro la Lazio"
+    }
+   ],
+   "diffidati": [],
+   "avversario": "Lazio",
+   "casa": true,
+   "kickoff": "Sabato 02 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 14:00",
+   "da_verificare": [
+    {
+     "nome": "Valdepenas",
+     "nota": "Lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Parisi",
+     "nota": "Infortunio al legamento crociato, rientro da inizio gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sutalo J.",
+     "nota": "Problema muscolare al flessore, da valutare convocazione nella 19a giornata",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Dragusin",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Viery",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Provstgaard",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Zaccagni",
+     "nota": "",
+     "tipo": "diffidati"
+    }
+   ]
+  },
+  "Lazio": {
+   "infortunati": [
+    {
+     "nome": "Doekhi",
+     "nota": "Risentimento muscolare al soleo, out contro la Fiorentina"
+    },
+    {
+     "nome": "Rovella",
+     "nota": "Noie fisiche, assente contro la Fiorentina"
+    }
+   ],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Fiorentina",
+   "casa": false,
+   "kickoff": "Sabato 02 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 14:00",
+   "da_verificare": [
+    {
+     "nome": "Valdepenas",
+     "nota": "Lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Parisi",
+     "nota": "Infortunio al legamento crociato, rientro da inizio gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sutalo J.",
+     "nota": "Problema muscolare al flessore, da valutare convocazione nella 19a giornata",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Dragusin",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Viery",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Provstgaard",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Zaccagni",
+     "nota": "",
+     "tipo": "diffidati"
+    }
+   ]
+  },
+  "Torino": {
+   "infortunati": [
+    {
+     "nome": "Ismajli",
+     "nota": "Distrazione di basso grado ai flessori della coscia sinistra, out contro il Venezia"
+    },
+    {
+     "nome": "Zapata D.",
+     "nota": "Lieve affaticamento muscolare alla gamba, assente contro il Venezia"
+    },
+    {
+     "nome": "Mandragora",
+     "nota": "Lesione ai flessori della coscia destra, assente contro il Venezia"
+    }
+   ],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Venezia",
+   "casa": true,
+   "kickoff": "Sabato 02 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 14:03",
+   "da_verificare": [
+    {
+     "nome": "Belghali",
+     "nota": "Lussazione alla spalla, rientro dalla prima metà di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sverko",
+     "nota": "Problema all'anca, rientro metà gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sohm",
+     "nota": "Noie fisiche, assente a Torino",
+     "tipo": "infortunati"
+    }
+   ]
+  },
+  "Venezia": {
+   "infortunati": [],
+   "squalificati": [
+    {
+     "nome": "Juan Jesus",
+     "nota": ""
+    }
+   ],
+   "dubbio": [],
+   "diffidati": [
+    {
+     "nome": "Moreno M.",
+     "nota": ""
+    },
+    {
+     "nome": "Sohm",
+     "nota": ""
+    },
+    {
+     "nome": "Perez K.",
+     "nota": ""
+    }
+   ],
+   "avversario": "Torino",
+   "casa": false,
+   "kickoff": "Sabato 02 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 14:03",
+   "da_verificare": [
+    {
+     "nome": "Belghali",
+     "nota": "Lussazione alla spalla, rientro dalla prima metà di febbraio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sverko",
+     "nota": "Problema all'anca, rientro metà gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Sohm",
+     "nota": "Noie fisiche, assente a Torino",
+     "tipo": "infortunati"
+    }
+   ]
+  },
+  "Roma": {
+   "infortunati": [
+    {
+     "nome": "Hermoso",
+     "nota": "Noie muscolari alla gamba, assente contro il Frosinone"
+    }
+   ],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Frosinone",
+   "casa": true,
+   "kickoff": "Sabato 02 Gennaio, 18:00",
+   "aggiornato": "02/01/2027 - 17:02",
+   "da_verificare": [
+    {
+     "nome": "Mancini",
+     "nota": "Lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione nella 18a giornata",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Molina N.",
+     "nota": "Lesione di primo grado al bicipite femorale destro, rientro dalla prima metà di gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Oyono A.",
+     "nota": "Distorsione mediotarsica, rientro dalla seconda metà di gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Soulè",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Balerdi",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "De Roon",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Cittadini",
+     "nota": "",
+     "tipo": "diffidati"
+    }
+   ]
+  },
+  "Frosinone": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [
+    {
+     "nome": "Monterisi",
+     "nota": "Noie fisiche, in forte dubbio impiego contro la Roma"
+    }
+   ],
+   "diffidati": [],
+   "avversario": "Roma",
+   "casa": false,
+   "kickoff": "Sabato 02 Gennaio, 18:00",
+   "aggiornato": "02/01/2027 - 17:02",
+   "da_verificare": [
+    {
+     "nome": "Mancini",
+     "nota": "Lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione nella 18a giornata",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Molina N.",
+     "nota": "Lesione di primo grado al bicipite femorale destro, rientro dalla prima metà di gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Oyono A.",
+     "nota": "Distorsione mediotarsica, rientro dalla seconda metà di gennaio",
+     "tipo": "infortunati"
+    },
+    {
+     "nome": "Soulè",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Balerdi",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "De Roon",
+     "nota": "",
+     "tipo": "diffidati"
+    },
+    {
+     "nome": "Cittadini",
+     "nota": "",
+     "tipo": "diffidati"
+    }
+   ]
+  },
+  "Monza": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Milan",
+   "casa": true,
+   "kickoff": "Sabato 02 Gennaio, 20:45",
+   "aggiornato": "02/01/2027 - 08:47",
+   "da_verificare": []
+  },
+  "Milan": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Monza",
+   "casa": false,
+   "kickoff": "Sabato 02 Gennaio, 20:45",
+   "aggiornato": "02/01/2027 - 08:47",
+   "da_verificare": []
+  },
+  "Inter": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Sassuolo",
+   "casa": true,
+   "kickoff": "Domenica 03 Gennaio, 12:30",
+   "aggiornato": "02/01/2027 - 15:08",
+   "da_verificare": []
+  },
+  "Sassuolo": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Inter",
+   "casa": false,
+   "kickoff": "Domenica 03 Gennaio, 12:30",
+   "aggiornato": "02/01/2027 - 15:08",
+   "da_verificare": []
+  },
+  "Como": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Lecce",
+   "casa": true,
+   "kickoff": "Domenica 03 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 17:12",
+   "da_verificare": []
+  },
+  "Lecce": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Como",
+   "casa": false,
+   "kickoff": "Domenica 03 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 17:12",
+   "da_verificare": []
+  },
+  "Udinese": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Atalanta",
+   "casa": true,
+   "kickoff": "Domenica 03 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 17:33",
+   "da_verificare": []
+  },
+  "Atalanta": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Udinese",
+   "casa": false,
+   "kickoff": "Domenica 03 Gennaio, 15:00",
+   "aggiornato": "02/01/2027 - 17:33",
+   "da_verificare": []
+  },
+  "Parma": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Napoli",
+   "casa": true,
+   "kickoff": "Domenica 03 Gennaio, 18:00",
+   "aggiornato": "02/01/2027 - 18:01",
+   "da_verificare": []
+  },
+  "Napoli": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Parma",
+   "casa": false,
+   "kickoff": "Domenica 03 Gennaio, 18:00",
+   "aggiornato": "02/01/2027 - 18:01",
+   "da_verificare": []
+  },
+  "Bologna": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Juventus",
+   "casa": true,
+   "kickoff": "Domenica 03 Gennaio, 20:45",
+   "aggiornato": "02/01/2027 - 13:29",
+   "da_verificare": []
+  },
+  "Juventus": {
+   "infortunati": [],
+   "squalificati": [],
+   "dubbio": [],
+   "diffidati": [],
+   "avversario": "Bologna",
+   "casa": false,
+   "kickoff": "Domenica 03 Gennaio, 20:45",
+   "aggiornato": "02/01/2027 - 13:29",
+   "da_verificare": []
+  }
+ },
+ "changes": [
+  {
+   "ts": "2027-01-02T18:12:29Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 75,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2027-01-02T12:03:49Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2027-01-02T12:03:49Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2027-01-02T12:03:49Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 75,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2027-01-02T12:03:49Z",
+   "nome": "Pulisic",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2027-01-02T12:03:49Z",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "da": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-31T20:29:11Z",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "da": {
+    "stato": "panchina",
+    "pct": 40,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-29T13:26:12Z",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 40,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-23T12:08:34Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-23T12:08:34Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-23T12:08:34Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-23T12:08:34Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-23T12:08:34Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-20T16:03:15Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-20T16:03:15Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-19T19:17:17Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-19T19:17:17Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 30,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-18T21:03:22Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-18T21:03:22Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-18T11:08:34Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-18T11:08:34Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-17T17:19:48Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-16T01:00:39Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Ramon",
+   "squadra": "Como",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-14T22:16:52Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-10T08:11:36Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Ramon",
+   "squadra": "Como",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-12-08T18:09:15Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Daffara",
+   "squadra": "Parma",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T22:02:02Z",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T14:19:38Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T14:19:38Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T14:19:38Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T14:19:38Z",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-06T14:19:38Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-05T14:13:16Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Daffara",
+   "squadra": "Parma",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Scalvini",
+   "squadra": "Atalanta",
+   "da": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-12-04T23:09:56Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-29T14:07:41Z",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Scalvini",
+   "squadra": "Atalanta",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 65,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "da": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": [
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-27T23:23:18Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Scalvini",
+   "squadra": "Atalanta",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Bastoni",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Modric",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": [
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Pulisic",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Politano",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": [
+     "ballottaggio",
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Woltemade",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-25T15:28:54Z",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T20:27:26Z",
+   "nome": "Maignan",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T20:27:26Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T20:27:26Z",
+   "nome": "Pulisic",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T13:15:01Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T13:15:01Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T13:15:01Z",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-22T13:15:01Z",
+   "nome": "Woltemade",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T20:13:27Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T20:13:27Z",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": [
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-21T13:23:49Z",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Lucumì",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 75,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "panchina",
+    "pct": 35,
+    "flags": [
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 50,
+    "flags": [
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": [
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-19T14:19:12Z",
+   "nome": "Vitinha O.",
+   "squadra": "Genoa",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-17T14:17:06Z",
+   "nome": "Maignan",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-15T23:30:09Z",
+   "nome": "Maignan",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-15T19:20:58Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 90,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-15T19:20:58Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 60,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 70,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-09T23:23:52Z",
+   "nome": "Vojvoda",
+   "squadra": "Udinese",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-09T23:23:52Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-09T23:23:52Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": [
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-09T23:23:52Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 25,
+    "flags": [
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-09T23:23:52Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-07T00:04:11Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-06T01:29:47Z",
+   "nome": "Cacciamani",
+   "squadra": "Torino",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-06T01:29:47Z",
+   "nome": "Atta",
+   "squadra": "Fiorentina",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-06T01:29:47Z",
+   "nome": "Diao",
+   "squadra": "Como",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-06T01:29:47Z",
+   "nome": "Neres",
+   "squadra": "Napoli",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "assente",
+    "pct": null,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-04T15:59:19Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": [
+     "in dubbio"
+    ]
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 55,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-03T20:04:35Z",
+   "nome": "Akanji",
+   "squadra": "Inter",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-03T20:04:35Z",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-03T20:04:35Z",
+   "nome": "Jones C.",
+   "squadra": "Inter",
+   "da": {
+    "stato": "indisponibile",
+    "pct": 0,
+    "flags": []
+   },
+   "a": {
+    "stato": "panchina",
+    "pct": 20,
+    "flags": [
+     "in dubbio"
+    ]
+   }
+  },
+  {
+   "ts": "2026-11-03T20:04:35Z",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-02T22:27:26Z",
+   "nome": "Daffara",
+   "squadra": "Parma",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-02T13:24:11Z",
+   "nome": "Ramon",
+   "squadra": "Como",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-02T13:24:11Z",
+   "nome": "Koopmeiners",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-02T13:24:11Z",
+   "nome": "Woltemade",
+   "squadra": "Juventus",
+   "da": {
+    "stato": "titolare",
+    "pct": 85,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-11-02T13:24:11Z",
+   "nome": "Adams C.",
+   "squadra": "Torino",
+   "da": {
+    "stato": "titolare",
+    "pct": 60,
+    "flags": [
+     "ballottaggio"
+    ]
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  },
+  {
+   "ts": "2026-10-31T23:20:13Z",
+   "nome": "Gila",
+   "squadra": "Milan",
+   "da": {
+    "stato": "titolare",
+    "pct": 80,
+    "flags": []
+   },
+   "a": {
+    "stato": "titolare",
+    "pct": 100,
+    "flags": []
+   }
+  }
+ ],
+ "nazionali": {
+  "parser": 3,
+  "updated": "2027-01-02T18:13:19Z",
+  "ok": true,
+  "found": 25,
+  "teams_read": 20,
+  "errors": [],
+  "players": {
+   "Daffara": {
+    "wiki": "Giovanni Daffara",
+    "full": "Giovanni Daffara",
+    "team": {
+     "page": "Italy national under-21 football team",
+     "shown": "Italy U21",
+     "years": "2026–",
+     "open": true,
+     "caps": 1,
+     "goals": 0,
+     "level": "giovanile",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Parma",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 1,
+    "goals_tot": 0,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the friendly matches against France and Belgium on 13 and 16 November 2026 respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Corvi": {
+    "wiki": "Edoardo Corvi",
+    "full": "Edoardo Corvi",
+    "team": null,
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Parma",
+    "status": "fuori",
+    "note": "Nessuna presenza in nazionale",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "team_page": null,
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Maignan": {
+    "wiki": "Mike Maignan",
+    "full": "Mike Maignan",
+    "team": {
+     "page": "France national football team",
+     "shown": "France",
+     "years": "2020–",
+     "open": true,
+     "caps": 53,
+     "goals": 0,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Milan",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-25",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 53,
+    "goals_tot": 0,
+    "next_date": "2027-03-25",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "France national football team",
+    "nat": "Francia",
+    "code": "FRA",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Italy and Turkey on 12 and 15 November 2026 respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Ramon": {
+    "wiki": "Jacobo Ramón",
+    "full": "Jacobo Ramón",
+    "team": {
+     "page": "Spain national under-21 football team",
+     "shown": "Spain U21",
+     "years": "2025–",
+     "open": true,
+     "caps": 5,
+     "goals": 2,
+     "level": "giovanile",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Como",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 5,
+    "goals_tot": 2,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Spagna",
+    "code": "ESP",
+    "squad_intro": "The following players were named in the squad for the 2027 UEFA European Under-21 Championship qualification Group A matches against Finland, San Marino and Romania on 25, 30 September and 6 October 2026; respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Lucumì": {
+    "wiki": "Jhon Lucumí",
+    "full": "Jhon Lucumí",
+    "team": {
+     "page": "Colombia national football team",
+     "shown": "Colombia",
+     "years": "2019–",
+     "open": true,
+     "caps": 46,
+     "goals": 1,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Juventus",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 46,
+    "goals_tot": 1,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Colombia national football team",
+    "nat": "Colombia",
+    "code": "COL",
+    "squad_intro": "The following players were called up for the friendly matches against Chile on 13 and 17 November 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Gila": {
+    "wiki": "Mario Gila",
+    "full": "Mario Gila",
+    "team": {
+     "page": "Spain national under-21 football team",
+     "shown": "Spain U21",
+     "years": "2022–2023",
+     "open": false,
+     "caps": 9,
+     "goals": 0,
+     "level": "giovanile",
+     "current": false
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Milan",
+    "status": "fuori",
+    "note": "Ultima nazionale: Spain U21 (2022–2023)",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Spagna",
+    "code": "ESP",
+    "squad_intro": "The following players were named in the squad for the 2027 UEFA European Under-21 Championship qualification Group A matches against Finland, San Marino and Romania on 25, 30 September and 6 October 2026; respectively.",
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Scalvini": {
+    "wiki": "Giorgio Scalvini",
+    "full": "Giorgio Scalvini",
+    "team": {
+     "page": "Italy national football team",
+     "shown": "Italy",
+     "years": "2022–",
+     "open": true,
+     "caps": 13,
+     "goals": 0,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Atalanta",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-26",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 13,
+    "goals_tot": 0,
+    "next_date": "2027-03-26",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Italy national football team",
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against France and Belgium on 12 and 15 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Vojvoda": {
+    "wiki": "Mërgim Vojvoda",
+    "full": "Mërgim Vojvoda",
+    "team": {
+     "page": "Kosovo national football team",
+     "shown": "Kosovo",
+     "years": "2017–",
+     "open": true,
+     "caps": 81,
+     "goals": 3,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Udinese",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 81,
+    "goals_tot": 3,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Kosovo national football team",
+    "nat": "Kosovo",
+    "code": "KVX",
+    "squad_intro": "*The following players were called up for the 2026–27 UEFA Nations League matches against Israel and the Republic of Ireland, on 14 and 17 November 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Zortea": {
+    "wiki": "Nadir Zortea",
+    "full": "Nadir Zortea",
+    "team": null,
+    "resolved": "2026-12-31T12:58:31Z",
+    "squadra": "Bologna",
+    "status": "fuori",
+    "note": "Nessuna presenza in nazionale",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "team_page": null,
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Akanji": {
+    "wiki": "Manuel Akanji",
+    "full": "Manuel Akanji",
+    "team": {
+     "page": "Switzerland national football team",
+     "shown": "Switzerland",
+     "years": "2017–",
+     "open": true,
+     "caps": 92,
+     "goals": 4,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Inter",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 92,
+    "goals_tot": 4,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Switzerland national football team",
+    "nat": "Svizzera",
+    "code": "SUI",
+    "squad_intro": "The following players were called up to Switzerland's squad for their UEFA Nations League matches against Slovenia and Scotland on 13 and 16 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Bastoni": {
+    "wiki": "Alessandro Bastoni",
+    "full": "Alessandro Bastoni",
+    "team": {
+     "page": "Italy national football team",
+     "shown": "Italy",
+     "years": "2020–",
+     "open": true,
+     "caps": 48,
+     "goals": 5,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Inter",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-26",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 48,
+    "goals_tot": 5,
+    "next_date": "2027-03-26",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Italy national football team",
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against France and Belgium on 12 and 15 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Cacciamani": {
+    "wiki": "Alessio Cacciamani",
+    "full": "Alessio Cacciamani",
+    "team": {
+     "page": "Italy national under-21 football team",
+     "shown": "Italy U21",
+     "years": "2026–",
+     "open": true,
+     "caps": 3,
+     "goals": 0,
+     "level": "giovanile",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Torino",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 3,
+    "goals_tot": 0,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the friendly matches against France and Belgium on 13 and 16 November 2026 respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Atta": {
+    "wiki": "Arthur Atta",
+    "full": "Arthur Atta",
+    "team": {
+     "page": "France national under-20 football team",
+     "shown": "France U20",
+     "years": "2023–2024",
+     "open": false,
+     "caps": 6,
+     "goals": 0,
+     "level": "giovanile",
+     "current": false
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Fiorentina",
+    "status": "fuori",
+    "note": "Ultima nazionale: France U20 (2023–2024)",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Francia",
+    "code": "FRA",
+    "squad_intro": "The following players were named in the squad for the 2025 FIFA U-20 World Cup, to be played 27 September – 19 October 2025.",
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Colpani": {
+    "wiki": "Andrea Colpani",
+    "full": "Andrea Colpani",
+    "team": {
+     "page": "Italy national under-21 football team",
+     "shown": "Italy U21",
+     "years": "2020",
+     "open": false,
+     "caps": 3,
+     "goals": 1,
+     "level": "giovanile",
+     "current": false
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Monza",
+    "status": "fuori",
+    "note": "Ultima nazionale: Italy U21 (2020)",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the friendly matches against France and Belgium on 13 and 16 November 2026 respectively.",
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Koopmeiners": {
+    "wiki": "Teun Koopmeiners",
+    "full": "Teun Koopmeiners",
+    "team": {
+     "page": "Netherlands national football team",
+     "shown": "Netherlands",
+     "years": "2020–",
+     "open": true,
+     "caps": 35,
+     "goals": 4,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Juventus",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 35,
+    "goals_tot": 4,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Netherlands national football team",
+    "nat": "Paesi Bassi",
+    "code": "NED",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Greece and Germany on 13 and 16 November 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Jones C.": {
+    "wiki": "Curtis Jones (footballer, born 2001)",
+    "full": "Curtis Jones",
+    "team": {
+     "page": "England national football team",
+     "shown": "England",
+     "years": "2024–",
+     "open": true,
+     "caps": 6,
+     "goals": 1,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Inter",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-27",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "next_date": "2027-03-27",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "England national football team",
+    "nat": "Inghilterra",
+    "code": "ENG",
+    "squad_intro": "The following 26 players were named in the squad for the 2026–27 UEFA Nations League A matches against Croatia and Spain on 12 and 15 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Modric": {
+    "wiki": "Luka Modrić",
+    "full": "Luka Modrić",
+    "team": {
+     "page": "Croatia national football team",
+     "shown": "Croatia",
+     "years": "2006–",
+     "open": true,
+     "caps": 208,
+     "goals": 30,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Milan",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 208,
+    "goals_tot": 30,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Croatia national football team",
+    "nat": "Croazia",
+    "code": "CRO",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League A matches in November 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Pulisic": {
+    "wiki": "Christian Pulisic",
+    "full": "Christian Pulisic",
+    "team": {
+     "page": "United States men's national soccer team",
+     "shown": "United States",
+     "years": "2016–",
+     "open": true,
+     "caps": 92,
+     "goals": 36,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Milan",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "United States men's national soccer team",
+    "nat": "Stati Uniti",
+    "code": "USA",
+    "squad_intro": "The following 26 players were called up for the Friendly match against Jamaica on December 13, 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Politano": {
+    "wiki": "Matteo Politano",
+    "full": "Matteo Politano",
+    "team": {
+     "page": "Italy national football team",
+     "shown": "Italy",
+     "years": "2018–",
+     "open": true,
+     "caps": 20,
+     "goals": 4,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Napoli",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-26",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 20,
+    "goals_tot": 4,
+    "next_date": "2027-03-26",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Italy national football team",
+    "nat": "Italia",
+    "code": "ITA",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against France and Belgium on 12 and 15 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Diao": {
+    "wiki": "Assane Diao",
+    "full": "Assane Diao",
+    "team": {
+     "page": "Senegal national football team",
+     "shown": "Senegal",
+     "years": "2025–",
+     "open": true,
+     "caps": 9,
+     "goals": 0,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Como",
+    "status": "nessuna_sosta",
+    "note": "Nessuna partita in calendario",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 9,
+    "goals_tot": 0,
+    "next_date": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Senegal national football team",
+    "nat": "Senegal",
+    "code": "SEN",
+    "squad_intro": "The following players were called up for the 2027 Africa Cup of Nations qualification matches against Sudan on 12 and 16 November 2026 respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Neres": {
+    "wiki": "David Neres",
+    "full": "David Neres",
+    "team": {
+     "page": "Brazil national football team",
+     "shown": "Brazil",
+     "years": "2019–2023",
+     "open": false,
+     "caps": 8,
+     "goals": 1,
+     "level": "A",
+     "current": false
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Napoli",
+    "status": "fuori",
+    "note": "Ultima nazionale: Brazil (2019–2023)",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Brazil national football team",
+    "nat": "Brasile",
+    "code": "BRA",
+    "squad_intro": "The following 26 players were named in the squad for the friendly matches against Japan and Singapore on 14 and 17 November 2026, respectively.",
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "Woltemade": {
+    "wiki": "Nick Woltemade",
+    "full": "Nick Woltemade",
+    "team": {
+     "page": "Germany national football team",
+     "shown": "Germany",
+     "years": "2025–",
+     "open": true,
+     "caps": 14,
+     "goals": 4,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Juventus",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-25",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 14,
+    "goals_tot": 4,
+    "next_date": "2027-03-25",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Germany national football team",
+    "nat": "Germania",
+    "code": "GER",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Serbia and the Netherlands on 13 and 16 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Adams C.": {
+    "wiki": "Ché Adams",
+    "full": "Ché Adams",
+    "team": {
+     "page": "Scotland national football team",
+     "shown": "Scotland",
+     "years": "2021–",
+     "open": true,
+     "caps": 51,
+     "goals": 13,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Torino",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-26",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 51,
+    "goals_tot": 13,
+    "next_date": "2027-03-26",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Scotland national football team",
+    "nat": "Scozia",
+    "code": "SCO",
+    "squad_intro": "The following players were called up for the 2026–27 UEFA Nations League matches in November 2026.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   },
+   "Vitinha O.": {
+    "wiki": "Vitinha (footballer, born March 2000)",
+    "full": "Vitinha",
+    "team": {
+     "page": "Portugal national under-21 football team",
+     "shown": "Portugal U21",
+     "years": "2021–2023",
+     "open": false,
+     "caps": 10,
+     "goals": 4,
+     "level": "giovanile",
+     "current": false
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Genoa",
+    "status": "fuori",
+    "note": "Ultima nazionale: Portugal U21 (2021–2023)",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": null,
+    "goals_tot": null,
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "nat": "Portogallo",
+    "code": "POR",
+    "squad_intro": "The following players were called up for the preparation match against England and Norway on 13 and 17 November respectively.",
+    "label": "Fuori dal giro",
+    "news": []
+   },
+   "De Ketelaere": {
+    "wiki": "Charles De Ketelaere",
+    "full": "Charles De Ketelaere",
+    "team": {
+     "page": "Belgium national football team",
+     "shown": "Belgium",
+     "years": "2020–",
+     "open": true,
+     "caps": 41,
+     "goals": 9,
+     "level": "A",
+     "current": true
+    },
+    "resolved": "2026-12-31T01:17:33Z",
+    "squadra": "Atalanta",
+    "status": "nessuna_sosta",
+    "note": "Prossima partita della nazionale: 2027-03-25",
+    "fixtures": [],
+    "played": null,
+    "scored": 0,
+    "caps": 41,
+    "goals_tot": 10,
+    "next_date": "2027-03-25",
+    "done": false,
+    "window": null,
+    "caps_base": null,
+    "team_page": "Belgium national football team",
+    "nat": "Belgio",
+    "code": "BEL",
+    "squad_intro": "The following players were selected for the UEFA Nations League matches against Turkey and Italy on 12 and 15 November 2026, respectively.",
+    "label": "Nessuna partita in vista",
+    "news": []
+   }
+  },
+  "changes": [
+   {
+    "ts": "2026-12-24T12:18:40Z",
+    "nome": "Zortea",
+    "da": "Da verificare",
+    "a": "Fuori dal giro",
+    "nat": "",
+    "note": "Nessuna presenza in nazionale"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "De Ketelaere",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Belgio",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Adams C.",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Scozia",
+    "note": "Prossima partita della nazionale: 2027-03-26"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Woltemade",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Germania",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Diao",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Senegal",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Politano",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Prossima partita della nazionale: 2027-03-26"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Pulisic",
+    "da": "Non convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Stati Uniti",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Modric",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Croazia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Jones C.",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Inghilterra",
+    "note": "Prossima partita della nazionale: 2027-03-27"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Koopmeiners",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Paesi Bassi",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Cacciamani",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Bastoni",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Prossima partita della nazionale: 2027-03-26"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Akanji",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Svizzera",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Vojvoda",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Kosovo",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Scalvini",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Prossima partita della nazionale: 2027-03-26"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Lucumì",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Colombia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Ramon",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Spagna",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Maignan",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Francia",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-12-18T00:57:40Z",
+    "nome": "Daffara",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "De Ketelaere",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Belgio",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Adams C.",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Scozia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Woltemade",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Germania",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Diao",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Senegal",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Politano",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Pulisic",
+    "da": "Nessuna partita in vista",
+    "a": "Non convocato",
+    "nat": "Stati Uniti",
+    "note": ""
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Modric",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Croazia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Jones C.",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Inghilterra",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Koopmeiners",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Paesi Bassi",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Cacciamani",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Bastoni",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Akanji",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Svizzera",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Vojvoda",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Kosovo",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Scalvini",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Lucumì",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Colombia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Ramon",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Spagna",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Maignan",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Francia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-12-07T16:53:18Z",
+    "nome": "Daffara",
+    "da": "Nessuna partita in vista",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "De Ketelaere",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Belgio",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Vitinha O.",
+    "da": "Convocato",
+    "a": "Fuori dal giro",
+    "nat": "Portogallo",
+    "note": "Ultima nazionale: Portugal U21 (2021–2023)"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Adams C.",
+    "da": "Convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Scozia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Woltemade",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Germania",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Diao",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Senegal",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Politano",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Pulisic",
+    "da": "Non convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Stati Uniti",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Modric",
+    "da": "Convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Croazia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Jones C.",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Inghilterra",
+    "note": "Prossima partita della nazionale: 2027-03-27"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Koopmeiners",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Paesi Bassi",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Cacciamani",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Bastoni",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Akanji",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Svizzera",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Vojvoda",
+    "da": "Convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Kosovo",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Scalvini",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Lucumì",
+    "da": "Convocato",
+    "a": "Nessuna partita in vista",
+    "nat": "Colombia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Ramon",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Spagna",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Maignan",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Francia",
+    "note": "Prossima partita della nazionale: 2027-03-25"
+   },
+   {
+    "ts": "2026-11-22T00:38:42Z",
+    "nome": "Daffara",
+    "da": "Lista non ancora uscita",
+    "a": "Nessuna partita in vista",
+    "nat": "Italia",
+    "note": "Nessuna partita in calendario"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Woltemade",
+    "da": "Non convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Germania",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Diao",
+    "da": "Non convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Senegal",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Koopmeiners",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Paesi Bassi",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Cacciamani",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Akanji",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Svizzera",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-21T13:24:40Z",
+    "nome": "Daffara",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "De Ketelaere",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Belgio",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Politano",
+    "da": "Non convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Jones C.",
+    "da": "Non convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Inghilterra",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Bastoni",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Scalvini",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Italia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Ramon",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Spagna",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-20T13:57:22Z",
+    "nome": "Maignan",
+    "da": "Convocato",
+    "a": "Lista non ancora uscita",
+    "nat": "Francia",
+    "note": "Sosta in corso: la lista di questa nazionale non è ancora aggiornata"
+   },
+   {
+    "ts": "2026-11-10T11:45:15Z",
+    "nome": "Vitinha O.",
+    "da": "Fuori dal giro",
+    "a": "Convocato",
+    "nat": "Portogallo",
+    "note": "Chiamato in nazionale maggiore."
+   },
+   {
+    "ts": "2026-11-10T11:45:15Z",
+    "nome": "Ramon",
+    "da": "Lista non ancora uscita",
+    "a": "Convocato",
+    "nat": "Spagna",
+    "note": "Chiamato in nazionale maggiore."
+   }
+  ],
+  "news_status": {
+   "ok": true,
+   "feeds": 0,
+   "errors": 0,
+   "when": "2027-01-02T18:13:19Z"
+  },
+  "teams": {
+   "Belgium national football team": {
+    "code": "BEL",
+    "name": "Belgio",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-15"
+    ],
+    "intro": "The following players were selected for the UEFA Nations League matches against Turkey and Italy on 12 and 15 November 2026, respectively.",
+    "squad_size": 26,
+    "fixtures": 18
+   },
+   "Brazil national football team": {
+    "code": "BRA",
+    "name": "Brasile",
+    "squad_dates": [
+     "2026-11-14",
+     "2026-11-17"
+    ],
+    "intro": "The following 26 players were named in the squad for the friendly matches against Japan and Singapore on 14 and 17 November 2026, respectively.",
+    "squad_size": 25,
+    "fixtures": 16
+   },
+   "Colombia national football team": {
+    "code": "COL",
+    "name": "Colombia",
+    "squad_dates": [
+     "2026-11-13",
+     "2026-11-17"
+    ],
+    "intro": "The following players were called up for the friendly matches against Chile on 13 and 17 November 2026.",
+    "squad_size": 26,
+    "fixtures": 0
+   },
+   "Croatia national football team": {
+    "code": "CRO",
+    "name": "Croazia",
+    "squad_dates": [],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League A matches in November 2026.",
+    "squad_size": 23,
+    "fixtures": 0
+   },
+   "England national football team": {
+    "code": "ENG",
+    "name": "Inghilterra",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-15"
+    ],
+    "intro": "The following 26 players were named in the squad for the 2026–27 UEFA Nations League A matches against Croatia and Spain on 12 and 15 November 2026, respectively.",
+    "squad_size": 26,
+    "fixtures": 20
+   },
+   "France national football team": {
+    "code": "FRA",
+    "name": "Francia",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-15"
+    ],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Italy and Turkey on 12 and 15 November 2026 respectively.",
+    "squad_size": 23,
+    "fixtures": 20
+   },
+   "France national under-20 football team": {
+    "code": "FRA",
+    "name": "Francia",
+    "squad_dates": [
+     "2025-09-27",
+     "2025-10-19"
+    ],
+    "intro": "The following players were named in the squad for the 2025 FIFA U-20 World Cup, to be played 27 September – 19 October 2025.",
+    "squad_size": 21,
+    "fixtures": 0
+   },
+   "Germany national football team": {
+    "code": "GER",
+    "name": "Germania",
+    "squad_dates": [
+     "2026-11-13",
+     "2026-11-16"
+    ],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Serbia and the Netherlands on 13 and 16 November 2026, respectively.",
+    "squad_size": 24,
+    "fixtures": 16
+   },
+   "Italy national football team": {
+    "code": "ITA",
+    "name": "Italia",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-15"
+    ],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League matches against France and Belgium on 12 and 15 November 2026, respectively.",
+    "squad_size": 27,
+    "fixtures": 20
+   },
+   "Italy national under-21 football team": {
+    "code": "ITA",
+    "name": "Italia",
+    "squad_dates": [
+     "2026-11-13",
+     "2026-11-16"
+    ],
+    "intro": "The following players were called up for the friendly matches against France and Belgium on 13 and 16 November 2026 respectively.",
+    "squad_size": 25,
+    "fixtures": 0
+   },
+   "Kosovo national football team": {
+    "code": "KVX",
+    "name": "Kosovo",
+    "squad_dates": [
+     "2026-11-14",
+     "2026-11-17"
+    ],
+    "intro": "*The following players were called up for the 2026–27 UEFA Nations League matches against Israel and the Republic of Ireland, on 14 and 17 November 2026.",
+    "squad_size": 21,
+    "fixtures": 0
+   },
+   "Netherlands national football team": {
+    "code": "NED",
+    "name": "Paesi Bassi",
+    "squad_dates": [
+     "2026-11-13",
+     "2026-11-16"
+    ],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League matches against Greece and Germany on 13 and 16 November 2026.",
+    "squad_size": 23,
+    "fixtures": 0
+   },
+   "Portugal national football team": {
+    "code": "POR",
+    "name": "Portogallo",
+    "squad_dates": [
+     "2027-11-14",
+     "2027-11-17"
+    ],
+    "intro": "The following players were named in the squad for the 2026–27 UEFA Nations League matches against Denmark and Wales on 14 and 17 November respectively.",
+    "squad_size": 24,
+    "fixtures": 15
+   },
+   "Portugal national under-21 football team": {
+    "code": "POR",
+    "name": "Portogallo",
+    "squad_dates": [
+     "2027-11-13",
+     "2027-11-17"
+    ],
+    "intro": "The following players were called up for the preparation match against England and Norway on 13 and 17 November respectively.",
+    "squad_size": 24,
+    "fixtures": 0
+   },
+   "Scotland national football team": {
+    "code": "SCO",
+    "name": "Scozia",
+    "squad_dates": [],
+    "intro": "The following players were called up for the 2026–27 UEFA Nations League matches in November 2026.",
+    "squad_size": 26,
+    "fixtures": 21
+   },
+   "Senegal national football team": {
+    "code": "SEN",
+    "name": "Senegal",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-16"
+    ],
+    "intro": "The following players were called up for the 2027 Africa Cup of Nations qualification matches against Sudan on 12 and 16 November 2026 respectively.",
+    "squad_size": 23,
+    "fixtures": 0
+   },
+   "Spain national football team": {
+    "code": "ESP",
+    "name": "Spagna",
+    "squad_dates": [
+     "2026-11-12",
+     "2026-11-15"
+    ],
+    "intro": "The following 28 players were named in the squad for the 2026–27 UEFA Nations League A matches against the Czech Republic and England on 12 and 15 November 2026, respectively.",
+    "squad_size": 28,
+    "fixtures": 0
+   },
+   "Spain national under-21 football team": {
+    "code": "ESP",
+    "name": "Spagna",
+    "squad_dates": [
+     "2026-09-25",
+     "2026-09-30",
+     "2026-10-06"
+    ],
+    "intro": "The following players were named in the squad for the 2027 UEFA European Under-21 Championship qualification Group A matches against Finland, San Marino and Romania on 25, 30 September and 6 October 2026; respectively.",
+    "squad_size": 27,
+    "fixtures": 0
+   },
+   "Switzerland national football team": {
+    "code": "SUI",
+    "name": "Svizzera",
+    "squad_dates": [
+     "2026-11-13",
+     "2026-11-16"
+    ],
+    "intro": "The following players were called up to Switzerland's squad for their UEFA Nations League matches against Slovenia and Scotland on 13 and 16 November 2026, respectively.",
+    "squad_size": 28,
+    "fixtures": 0
+   },
+   "United States men's national soccer team": {
+    "code": "USA",
+    "name": "Stati Uniti",
+    "squad_dates": [
+     "2026-12-13"
+    ],
+    "intro": "The following 26 players were called up for the Friendly match against Jamaica on December 13, 2026.",
+    "squad_size": 26,
+    "fixtures": 0
+   }
+  }
+ }
+}
